@@ -30255,3 +30255,80 @@ java.lang.IllegalStateException: Authentication token not available. Login requi
 2025-10-16T03:52:54Z WARNING ws.ui.util.EDTDiagnostics: [EDT-DIAG] Cross-thread violation #1514: invokeLater attempted from  (virtual) [id=40] - Context: scheduled-command-period=500ms
 2025-10-16T03:52:54Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting EDT-scheduled-task in AWT-EventQueue-0 (platform) [id=79] - Context: period=500ms
 2025-10-16T03:52:54Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting scheduled-task in  (virtual) [id=140] - Context: delay=2699ms
+2025-10-16T03:52:54Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting fixed-delay-task in  (virtual) [id=111] - Context: delay=500ms
+2025-10-16T03:52:54Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Cross-thread EDT operation: scheduled-EDT-task requested from  (virtual) [id=111]
+2025-10-16T03:52:54Z WARNING ws.ui.util.EDTDiagnostics: [EDT-DIAG] Cross-thread violation #1515: invokeLater attempted from  (virtual) [id=111] - Context: scheduled-command-period=500ms
+2025-10-16T03:52:54Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting EDT-scheduled-task in AWT-EventQueue-0 (platform) [id=79] - Context: period=500ms
+2025-10-16T03:52:54Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Virtual thread #299 created for scheduled-task from  (virtual) [id=140]
+2025-10-16T03:52:54Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting fixed-delay-task in  (virtual) [id=130] - Context: delay=3000ms
+2025-10-16T03:52:55Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting fixed-delay-task in  (virtual) [id=45] - Context: delay=500ms
+2025-10-16T03:52:55Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Cross-thread EDT operation: scheduled-EDT-task requested from  (virtual) [id=45]
+2025-10-16T03:52:55Z WARNING ws.ui.util.EDTDiagnostics: [EDT-DIAG] Cross-thread violation #1516: invokeLater attempted from  (virtual) [id=45] - Context: scheduled-command-period=500ms
+2025-10-16T03:52:55Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting EDT-scheduled-task in AWT-EventQueue-0 (platform) [id=79] - Context: period=500ms
+2025-10-16T03:52:55Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting fixed-delay-task in  (virtual) [id=45] - Context: delay=500ms
+2025-10-16T03:52:55Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Cross-thread EDT operation: scheduled-EDT-task requested from  (virtual) [id=45]
+2025-10-16T03:52:55Z WARNING ws.ui.util.EDTDiagnostics: [EDT-DIAG] Cross-thread violation #1517: invokeLater attempted from  (virtual) [id=45] - Context: scheduled-command-period=500ms
+2025-10-16T03:52:55Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting EDT-scheduled-task in AWT-EventQueue-0 (platform) [id=79] - Context: period=500ms
+2025-10-16T03:52:56Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting fixed-delay-task in  (virtual) [id=45] - Context: delay=500ms
+2025-10-16T03:52:56Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Cross-thread EDT operation: scheduled-EDT-task requested from  (virtual) [id=45]
+2025-10-16T03:52:56Z WARNING ws.ui.util.EDTDiagnostics: [EDT-DIAG] Cross-thread violation #1518: invokeLater attempted from  (virtual) [id=45] - Context: scheduled-command-period=500ms
+2025-10-16T03:52:56Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting EDT-scheduled-task in AWT-EventQueue-0 (platform) [id=79] - Context: period=500ms
+2025-10-16T03:52:56Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting fixed-delay-task in  (virtual) [id=122] - Context: delay=60000ms
+2025-10-16T03:52:56Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting timecard-upload-queue in  (virtual) [id=122] - Context: processing
+2025-10-16T03:52:56Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting fixed-delay-task in  (virtual) [id=116] - Context: delay=500ms
+2025-10-16T03:52:56Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Cross-thread EDT operation: scheduled-EDT-task requested from  (virtual) [id=116]
+2025-10-16T03:52:56Z WARNING ws.ui.util.EDTDiagnostics: [EDT-DIAG] Cross-thread violation #1519: invokeLater attempted from  (virtual) [id=116] - Context: scheduled-command-period=500ms
+2025-10-16T03:52:56Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting EDT-scheduled-task in AWT-EventQueue-0 (platform) [id=79] - Context: period=500ms
+2025-10-16T03:52:57Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting fixed-delay-task in  (virtual) [id=116] - Context: delay=500ms
+2025-10-16T03:52:57Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Cross-thread EDT operation: scheduled-EDT-task requested from  (virtual) [id=116]
+2025-10-16T03:52:57Z WARNING ws.ui.util.EDTDiagnostics: [EDT-DIAG] Cross-thread violation #1520: invokeLater attempted from  (virtual) [id=116] - Context: scheduled-command-period=500ms
+2025-10-16T03:52:57Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting EDT-scheduled-task in AWT-EventQueue-0 (platform) [id=79] - Context: period=500ms
+2025-10-16T03:52:57Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting scheduled-task in  (virtual) [id=129] - Context: delay=2689ms
+2025-10-16T03:52:57Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting fixed-delay-task in  (virtual) [id=110] - Context: delay=500ms
+2025-10-16T03:52:57Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Cross-thread EDT operation: scheduled-EDT-task requested from  (virtual) [id=110]
+2025-10-16T03:52:57Z WARNING ws.ui.util.EDTDiagnostics: [EDT-DIAG] Cross-thread violation #1521: invokeLater attempted from  (virtual) [id=110] - Context: scheduled-command-period=500ms
+2025-10-16T03:52:57Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting EDT-scheduled-task in AWT-EventQueue-0 (platform) [id=79] - Context: period=500ms
+2025-10-16T03:52:57Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Virtual thread #300 created for scheduled-task from  (virtual) [id=129]
+2025-10-16T03:52:57Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting fixed-delay-task in  (virtual) [id=82] - Context: delay=3000ms
+2025-10-16T03:52:58Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting fixed-delay-task in  (virtual) [id=66] - Context: delay=500ms
+2025-10-16T03:52:58Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Cross-thread EDT operation: scheduled-EDT-task requested from  (virtual) [id=66]
+2025-10-16T03:52:58Z WARNING ws.ui.util.EDTDiagnostics: [EDT-DIAG] Cross-thread violation #1522: invokeLater attempted from  (virtual) [id=66] - Context: scheduled-command-period=500ms
+2025-10-16T03:52:58Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting EDT-scheduled-task in AWT-EventQueue-0 (platform) [id=79] - Context: period=500ms
+2025-10-16T03:52:58Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting fixed-delay-task in  (virtual) [id=66] - Context: delay=500ms
+2025-10-16T03:52:58Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Cross-thread EDT operation: scheduled-EDT-task requested from  (virtual) [id=66]
+2025-10-16T03:52:58Z WARNING ws.ui.util.EDTDiagnostics: [EDT-DIAG] Cross-thread violation #1523: invokeLater attempted from  (virtual) [id=66] - Context: scheduled-command-period=500ms
+2025-10-16T03:52:58Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting EDT-scheduled-task in AWT-EventQueue-0 (platform) [id=79] - Context: period=500ms
+2025-10-16T03:52:58Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting fixed-delay-task in  (virtual) [id=150] - Context: delay=10000ms
+2025-10-16T03:52:59Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting fixed-delay-task in  (virtual) [id=160] - Context: delay=500ms
+2025-10-16T03:52:59Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Cross-thread EDT operation: scheduled-EDT-task requested from  (virtual) [id=160]
+2025-10-16T03:52:59Z WARNING ws.ui.util.EDTDiagnostics: [EDT-DIAG] Cross-thread violation #1524: invokeLater attempted from  (virtual) [id=160] - Context: scheduled-command-period=500ms
+2025-10-16T03:52:59Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting EDT-scheduled-task in AWT-EventQueue-0 (platform) [id=79] - Context: period=500ms
+2025-10-16T03:52:59Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting fixed-delay-task in  (virtual) [id=160] - Context: delay=500ms
+2025-10-16T03:52:59Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Cross-thread EDT operation: scheduled-EDT-task requested from  (virtual) [id=160]
+2025-10-16T03:52:59Z WARNING ws.ui.util.EDTDiagnostics: [EDT-DIAG] Cross-thread violation #1525: invokeLater attempted from  (virtual) [id=160] - Context: scheduled-command-period=500ms
+2025-10-16T03:52:59Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting EDT-scheduled-task in AWT-EventQueue-0 (platform) [id=79] - Context: period=500ms
+2025-10-16T03:53:00Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting fixed-delay-task in  (virtual) [id=160] - Context: delay=500ms
+2025-10-16T03:53:00Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Cross-thread EDT operation: scheduled-EDT-task requested from  (virtual) [id=160]
+2025-10-16T03:53:00Z WARNING ws.ui.util.EDTDiagnostics: [EDT-DIAG] Cross-thread violation #1526: invokeLater attempted from  (virtual) [id=160] - Context: scheduled-command-period=500ms
+2025-10-16T03:53:00Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting EDT-scheduled-task in AWT-EventQueue-0 (platform) [id=79] - Context: period=500ms
+2025-10-16T03:53:00Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting scheduled-task in  (virtual) [id=90] - Context: delay=2709ms
+2025-10-16T03:53:00Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting fixed-delay-task in  (virtual) [id=96] - Context: delay=500ms
+2025-10-16T03:53:00Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Cross-thread EDT operation: scheduled-EDT-task requested from  (virtual) [id=96]
+2025-10-16T03:53:00Z WARNING ws.ui.util.EDTDiagnostics: [EDT-DIAG] Cross-thread violation #1527: invokeLater attempted from  (virtual) [id=96] - Context: scheduled-command-period=500ms
+2025-10-16T03:53:00Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting EDT-scheduled-task in AWT-EventQueue-0 (platform) [id=79] - Context: period=500ms
+2025-10-16T03:53:00Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Virtual thread #301 created for scheduled-task from  (virtual) [id=90]
+2025-10-16T03:53:00Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting fixed-delay-task in  (virtual) [id=92] - Context: delay=3000ms
+2025-10-16T03:53:00Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Virtual thread #302 created for async-task from  (virtual) [id=92]
+2025-10-16T03:53:00Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting async-runnable in  (virtual) [id=92] - Context: background-task
+2025-10-16T03:53:00Z INFO ws.services.CaptureScreenStreamService: Creating video for screen display-1 from 11 images
+2025-10-16T03:53:01Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting fixed-delay-task in  (virtual) [id=103] - Context: delay=15000ms
+2025-10-16T03:53:01Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Cross-thread EDT operation: scheduled-EDT-task requested from  (virtual) [id=103]
+2025-10-16T03:53:01Z WARNING ws.ui.util.EDTDiagnostics: [EDT-DIAG] Cross-thread violation #1528: invokeLater attempted from  (virtual) [id=103] - Context: scheduled-command-period=15000ms
+2025-10-16T03:53:01Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting EDT-scheduled-task in AWT-EventQueue-0 (platform) [id=79] - Context: period=15000ms
+2025-10-16T03:53:01Z INFO ws.services.CaptureScreenStreamService: Uploading video for screen display-1 with duration 33.0 seconds
+2025-10-16T03:53:01Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Potential pinning operation #71: HTTP-POST in  (virtual) [id=92] - Context: POST /prod/?streamId=screen-display-1&durationSeconds=33.0&mediaType=screen
+2025-10-16T03:53:01Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting http-request in  (virtual) [id=92] - Context: POST /prod/?streamId=screen-display-1&durationSeconds=33.0&mediaType=screen
+2025-10-16T03:53:01Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting fixed-delay-task in  (virtual) [id=43] - Context: delay=500ms
+2025-10-16T03:53:01Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Cross-thread EDT operation: scheduled-EDT-task requested from  (virtual) [id=43]
+2025-10-16T03:53:01Z WARNING ws.ui.util.EDTDiagnostics: [EDT-DIAG] Cross-thread violation #1529: invokeLater attempted from  (virtual) [id=43] - Context: scheduled-command-period=500ms
+2025-10-16T03:53:01Z INFO ws.util.ThreadDiagnostics: [THREAD-DIAG] Starting EDT-scheduled-task in AWT-EventQueue-0 (platform) [id=79] - Context: period=500ms

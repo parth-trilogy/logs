@@ -12586,3 +12586,765 @@ Error 1: 43:46: execution error: Google Chrome got an error: Connection is inval
 2025-10-16 08:00:15,288 pool-35-thread-130               INFO  ScreenStreamCapture               Captured screen media content with duration 9.011
 2025-10-16 08:00:15,886 AWT-EventQueue-0                 INFO  MainFrame                         Status Set to offline
 2025-10-16 08:00:17,075 Thread-2                         INFO  Application                       Shutting down.
+2025-10-16 12:42:47,658 main                             INFO  Application                       Use JavaCvDriver for os:26.0.1
+2025-10-16 12:42:47,693 main                             INFO  DataCapturer                      DataCapturer Step1
+2025-10-16 12:42:47,698 main                             INFO  DataCapturer                      DataCapturer Step2
+2025-10-16 12:42:47,698 main                             INFO  DataCapturer                      DataCapturer Step3
+2025-10-16 12:42:47,699 main                             INFO  DataCapturer                      DataCapturer Step4
+2025-10-16 12:42:47,699 main                             INFO  DataCapturer                      DataCapturer Step5
+2025-10-16 12:42:47,699 main                             INFO  DataCapturer                      DataCapturer Step6
+2025-10-16 12:42:47,700 main                             INFO  DataCapturer                      DataCapturer Step7
+2025-10-16 12:42:47,700 main                             INFO  DataCapturer                      DataCapturer initialized
+2025-10-16 12:42:48,465 main                             INFO  AbstractJob                       
+2025-10-16 12:42:51,164 main                             INFO  Application                       Adding shutdown hook...
+2025-10-16 12:42:51,165 main                             INFO  Application                       Starting...
+2025-10-16 12:42:51,165 main                             INFO  Application                       Version: 20250801.256
+2025-10-16 12:42:51,167 main                             INFO  LogUtil                           System ApplicationSupportDirectory=/Users/parthahuja/Library/Application Support
+2025-10-16 12:42:51,167 main                             INFO  LogUtil                           System CachesDirectory=/Users/parthahuja/Library/Caches
+2025-10-16 12:42:51,167 main                             INFO  LogUtil                           System DocumentsDirectory=/Users/parthahuja/Documents
+2025-10-16 12:42:51,167 main                             INFO  LogUtil                           System LibraryDirectory=/Users/parthahuja/Library
+2025-10-16 12:42:51,167 main                             INFO  LogUtil                           System SandboxEnabled=true
+2025-10-16 12:42:51,167 main                             INFO  LogUtil                           System apple.laf.useScreenMenuBar=true
+2025-10-16 12:42:51,167 main                             INFO  LogUtil                           System awt.toolkit=sun.lwawt.macosx.LWCToolkit
+2025-10-16 12:42:51,167 main                             INFO  LogUtil                           System awt.useSystemAAFontSettings=on
+2025-10-16 12:42:51,168 main                             INFO  LogUtil                           System com.apple.macos.useScreenMenuBar=true
+2025-10-16 12:42:51,168 main                             INFO  LogUtil                           System com.apple.mrj.application.apple.menu.about.name=WorkSmart
+2025-10-16 12:42:51,168 main                             INFO  LogUtil                           System file.encoding=UTF-8
+2025-10-16 12:42:51,168 main                             INFO  LogUtil                           System file.encoding.pkg=sun.io
+2025-10-16 12:42:51,168 main                             INFO  LogUtil                           System file.separator=/
+2025-10-16 12:42:51,168 main                             INFO  LogUtil                           System gopherProxySet=false
+2025-10-16 12:42:51,168 main                             INFO  LogUtil                           System java.awt.graphicsenv=sun.awt.CGraphicsEnvironment
+2025-10-16 12:42:51,168 main                             INFO  LogUtil                           System java.awt.printerjob=sun.lwawt.macosx.CPrinterJob
+2025-10-16 12:42:51,168 main                             INFO  LogUtil                           System java.class.path=/Applications/WorkSmart.app/Contents/Java/Classes:/Applications/WorkSmart.app/Contents/Java/json-20150729.jar:/Applications/WorkSmart.app/Contents/Java/commons-logging-1.2.jar:/Applications/WorkSmart.app/Contents/Java/opencv.jar:/Applications/WorkSmart.app/Contents/Java/openblas-macosx-x86_64.jar:/Applications/WorkSmart.app/Contents/Java/jsr305-1.3.9.jar:/Applications/WorkSmart.app/Contents/Java/javacpp.jar:/Applications/WorkSmart.app/Contents/Java/error_prone_annotations-2.0.18.jar:/Applications/WorkSmart.app/Contents/Java/swing-worker-1.1.jar:/Applications/WorkSmart.app/Contents/Java/guava-22.0.jar:/Applications/WorkSmart.app/Contents/Java/appframework-1.0.3.jar:/Applications/WorkSmart.app/Contents/Java/lombok-1.18.0.jar:/Applications/WorkSmart.app/Contents/Java/javacv-platform.jar:/Applications/WorkSmart.app/Contents/Java/openblas-platform.jar:/Applications/WorkSmart.app/Contents/Java/log4j-1.2.17.jar:/Applications/WorkSmart.app/Contents/Java/ffmpeg-macosx-x86_64.jar:/Applications/WorkSmart.app/Contents/Java/javacpp-platform.jar:/Applications/WorkSmart.app/Contents/Java/jnativehook-2.2.2.jar:/Applications/WorkSmart.app/Contents/Java/opencv-platform.jar:/Applications/WorkSmart.app/Contents/Java/javacv.jar:/Applications/WorkSmart.app/Contents/Java/httpclient-4.5.1.jar:/Applications/WorkSmart.app/Contents/Java/webcam-capture-driver-opencv-0.3.16-SNAPSHOT.jar:/Applications/WorkSmart.app/Contents/Java/commons-io-2.4.jar:/Applications/WorkSmart.app/Contents/Java/webp-imageio-0.1.6.jar:/Applications/WorkSmart.app/Contents/Java/ffmpeg.jar:/Applications/WorkSmart.app/Contents/Java/openblas.jar:/Applications/WorkSmart.app/Contents/Java/jna-platform-4.1.0.jar:/Applications/WorkSmart.app/Contents/Java/commons-codec-1.10.jar:/Applications/WorkSmart.app/Contents/Java/opencv-macosx-x86_64.jar:/Applications/WorkSmart.app/Contents/Java/j2objc-annotations-1.1.jar:/Applications/WorkSmart.app/Contents/Java/deskapp.jar_temp.jar:/Applications/WorkSmart.app/Contents/Java/AppleScriptEngine.jar:/Applications/WorkSmart.app/Contents/Java/deskapp.jar:/Applications/WorkSmart.app/Contents/Java/junique-1.0.4.jar:/Applications/WorkSmart.app/Contents/Java/httpclient-cache-4.5.1.jar:/Applications/WorkSmart.app/Contents/Java/animal-sniffer-annotations-1.14.jar:/Applications/WorkSmart.app/Contents/Java/slf4j-log4j12-1.7.12.jar:/Applications/WorkSmart.app/Contents/Java/ffmpeg-platform.jar:/Applications/WorkSmart.app/Contents/Java/commons-lang-2.6.jar:/Applications/WorkSmart.app/Contents/Java/webcam-capture-0.3.12.jar:/Applications/WorkSmart.app/Contents/Java/platform-3.5.2.jar:/Applications/WorkSmart.app/Contents/Java/jna-4.2.1.jar:/Applications/WorkSmart.app/Contents/Java/slf4j-api-1.7.12.jar:/Applications/WorkSmart.app/Contents/Java/httpcore-4.4.3.jar:/Applications/WorkSmart.app/Contents/Java/httpmime-4.5.1.jar:/Applications/WorkSmart.app/Contents/Java/vlcj-3.10.1.jar:/Applications/WorkSmart.app/Contents/Java/orange-extensions-1.3.0.jar:/Applications/WorkSmart.app/Contents/Java/ezmorph-1.0.6.jar
+2025-10-16 12:42:51,169 main                             INFO  LogUtil                           System java.class.version=52.0
+2025-10-16 12:42:51,169 main                             INFO  LogUtil                           System java.endorsed.dirs=/Applications/WorkSmart.app/Contents/PlugIns/jdk1.8.0_251.jdk/Contents/Home/jre/lib/endorsed
+2025-10-16 12:42:51,169 main                             INFO  LogUtil                           System java.ext.dirs=/Users/parthahuja/Library/Java/Extensions:/Applications/WorkSmart.app/Contents/PlugIns/jdk1.8.0_251.jdk/Contents/Home/jre/lib/ext:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java
+2025-10-16 12:42:51,169 main                             INFO  LogUtil                           System java.home=/Applications/WorkSmart.app/Contents/PlugIns/jdk1.8.0_251.jdk/Contents/Home/jre
+2025-10-16 12:42:51,169 main                             INFO  LogUtil                           System java.io.tmpdir=/var/folders/tt/x6dzz6y16lx7d7539yzs7fym0000gn/T/
+2025-10-16 12:42:51,170 main                             INFO  LogUtil                           System java.library.path=/Applications/WorkSmart.app/Contents/MacOS
+2025-10-16 12:42:51,170 main                             INFO  LogUtil                           System java.runtime.name=Java(TM) SE Runtime Environment
+2025-10-16 12:42:51,170 main                             INFO  LogUtil                           System java.runtime.version=1.8.0_251-b08
+2025-10-16 12:42:51,170 main                             INFO  LogUtil                           System java.specification.name=Java Platform API Specification
+2025-10-16 12:42:51,170 main                             INFO  LogUtil                           System java.specification.vendor=Oracle Corporation
+2025-10-16 12:42:51,170 main                             INFO  LogUtil                           System java.specification.version=1.8
+2025-10-16 12:42:51,170 main                             INFO  LogUtil                           System java.vendor=Oracle Corporation
+2025-10-16 12:42:51,170 main                             INFO  LogUtil                           System java.vendor.url=http://java.oracle.com/
+2025-10-16 12:42:51,171 main                             INFO  LogUtil                           System java.vendor.url.bug=http://bugreport.sun.com/bugreport/
+2025-10-16 12:42:51,171 main                             INFO  LogUtil                           System java.version=1.8.0_251
+2025-10-16 12:42:51,171 main                             INFO  LogUtil                           System java.vm.info=mixed mode
+2025-10-16 12:42:51,171 main                             INFO  LogUtil                           System java.vm.name=Java HotSpot(TM) 64-Bit Server VM
+2025-10-16 12:42:51,171 main                             INFO  LogUtil                           System java.vm.specification.name=Java Virtual Machine Specification
+2025-10-16 12:42:51,171 main                             INFO  LogUtil                           System java.vm.specification.vendor=Oracle Corporation
+2025-10-16 12:42:51,171 main                             INFO  LogUtil                           System java.vm.specification.version=1.8
+2025-10-16 12:42:51,171 main                             INFO  LogUtil                           System java.vm.vendor=Oracle Corporation
+2025-10-16 12:42:51,171 main                             INFO  LogUtil                           System java.vm.version=25.251-b08
+2025-10-16 12:42:51,171 main                             INFO  LogUtil                           System line.separator=
+
+2025-10-16 12:42:51,171 main                             INFO  LogUtil                           System org.bytedeco.javacpp.maxPhysicalBytes=2816m
+2025-10-16 12:42:51,171 main                             INFO  LogUtil                           System os.arch=x86_64
+2025-10-16 12:42:51,171 main                             INFO  LogUtil                           System os.name=Mac OS X
+2025-10-16 12:42:51,171 main                             INFO  LogUtil                           System os.version=26.0.1
+2025-10-16 12:42:51,171 main                             INFO  LogUtil                           System path.separator=:
+2025-10-16 12:42:51,171 main                             INFO  LogUtil                           System sun.arch.data.model=64
+2025-10-16 12:42:51,171 main                             INFO  LogUtil                           System sun.awt.enableExtraMouseButtons=true
+2025-10-16 12:42:51,171 main                             INFO  LogUtil                           System sun.boot.class.path=/Applications/WorkSmart.app/Contents/PlugIns/jdk1.8.0_251.jdk/Contents/Home/jre/lib/resources.jar:/Applications/WorkSmart.app/Contents/PlugIns/jdk1.8.0_251.jdk/Contents/Home/jre/lib/rt.jar:/Applications/WorkSmart.app/Contents/PlugIns/jdk1.8.0_251.jdk/Contents/Home/jre/lib/sunrsasign.jar:/Applications/WorkSmart.app/Contents/PlugIns/jdk1.8.0_251.jdk/Contents/Home/jre/lib/jsse.jar:/Applications/WorkSmart.app/Contents/PlugIns/jdk1.8.0_251.jdk/Contents/Home/jre/lib/jce.jar:/Applications/WorkSmart.app/Contents/PlugIns/jdk1.8.0_251.jdk/Contents/Home/jre/lib/charsets.jar:/Applications/WorkSmart.app/Contents/PlugIns/jdk1.8.0_251.jdk/Contents/Home/jre/lib/jfr.jar:/Applications/WorkSmart.app/Contents/PlugIns/jdk1.8.0_251.jdk/Contents/Home/jre/classes
+2025-10-16 12:42:51,171 main                             INFO  LogUtil                           System sun.boot.library.path=/Applications/WorkSmart.app/Contents/PlugIns/jdk1.8.0_251.jdk/Contents/Home/jre/lib
+2025-10-16 12:42:51,171 main                             INFO  LogUtil                           System sun.cpu.endian=little
+2025-10-16 12:42:51,171 main                             INFO  LogUtil                           System sun.cpu.isalist=
+2025-10-16 12:42:51,171 main                             INFO  LogUtil                           System sun.font.fontmanager=sun.font.CFontManager
+2025-10-16 12:42:51,171 main                             INFO  LogUtil                           System sun.io.unicode.encoding=UnicodeBig
+2025-10-16 12:42:51,171 main                             INFO  LogUtil                           System sun.java.command=com.virtualoffice.client.Application
+2025-10-16 12:42:51,171 main                             INFO  LogUtil                           System sun.java.launcher=SUN_STANDARD
+2025-10-16 12:42:51,171 main                             INFO  LogUtil                           System sun.jnu.encoding=UTF-8
+2025-10-16 12:42:51,172 main                             INFO  LogUtil                           System sun.management.compiler=HotSpot 64-Bit Tiered Compilers
+2025-10-16 12:42:51,172 main                             INFO  LogUtil                           System sun.os.patch.level=unknown
+2025-10-16 12:42:51,172 main                             INFO  LogUtil                           System swing.aatext=true
+2025-10-16 12:42:51,173 main                             INFO  LogUtil                           System user.country=IN
+2025-10-16 12:42:51,174 main                             INFO  LogUtil                           System user.dir=/Users/parthahuja
+2025-10-16 12:42:51,174 main                             INFO  LogUtil                           System user.home=/Users/parthahuja
+2025-10-16 12:42:51,174 main                             INFO  LogUtil                           System user.language=en
+2025-10-16 12:42:51,174 main                             INFO  LogUtil                           System user.name=parthahuja
+2025-10-16 12:42:51,174 main                             INFO  LogUtil                           System user.timezone=Asia/Kolkata
+2025-10-16 12:42:51,174 main                             INFO  LogUtil                           System version=20250801.256
+2025-10-16 12:42:51,176 main                             INFO  Application                       Screens: 1
+2025-10-16 12:42:51,177 main                             INFO  Application                       1512.0x982.0
+2025-10-16 12:42:51,179 main                             INFO  Preferences                       Preference com.virtualoffice.client.Application.webcamSource=MacBook Pro Camera
+2025-10-16 12:42:51,179 main                             INFO  Preferences                       Preference com.virtualoffice.client.Application.licenseAgreed=true
+2025-10-16 12:42:51,179 main                             INFO  Preferences                       Preference com.virtualoffice.client.Application.signInOnLaunch=false
+2025-10-16 12:42:51,179 main                             INFO  Preferences                       Preference com.virtualoffice.client.Application.webcamEnable=true
+2025-10-16 12:42:51,179 main                             INFO  Preferences                       Preference com.virtualoffice.client.Application.uploadLogs=true
+2025-10-16 12:42:51,179 main                             INFO  Preferences                       Preference com.virtualoffice.client.net.ProxyInfo.type=NONE
+2025-10-16 12:42:51,179 main                             INFO  Preferences                       Preference com.virtualoffice.client.Application.webcamDelay=5
+2025-10-16 12:42:51,179 main                             INFO  Preferences                       Preference com.virtualoffice.client.Application.webcamFrameRate=30.0
+2025-10-16 12:42:51,179 main                             INFO  Preferences                       Preference com.virtualoffice.client.Application.launchAtStartup=false
+2025-10-16 12:42:51,179 main                             INFO  Preferences                       Preference com.virtualoffice.client.ui.LoginFrame.userName=aryaanahuja14@gmail.com
+2025-10-16 12:42:51,179 main                             INFO  Preferences                       Preference com.virtualoffice.client.ui.LoginFrame.rememberMe=true
+2025-10-16 12:42:51,179 main                             INFO  Preferences                       Preference com.virtualoffice.client.Application.webcamExceptions=[]
+2025-10-16 12:42:51,179 main                             INFO  Preferences                       Preference com.virtualoffice.client.Application.webcamDriver=OpenCV
+2025-10-16 12:42:51,179 main                             INFO  Preferences                       Preference com.virtualoffice.client.Application.startActivityOnSignIn=false
+2025-10-16 12:42:51,181 main                             INFO  Application                       Latest build with old files check...
+2025-10-16 12:42:51,181 main                             INFO  Application                       Acquiring unique lock...
+2025-10-16 12:42:51,190 main                             INFO  Application                       Lock acquired.
+2025-10-16 12:42:51,193 AWT-EventQueue-0                 INFO  Application                       Running event queue event...
+2025-10-16 12:42:51,213 AWT-EventQueue-0                 INFO  Application                       window translucency supported: true
+2025-10-16 12:42:51,468 AWT-EventQueue-0                 INFO  Application                       Bringing update frame to front...
+2025-10-16 12:42:51,927 SwingWorker-pool-16-thread-1     INFO  UpdateCheckFrame                  Gettinng update info...
+2025-10-16 12:42:51,930 SwingWorker-pool-16-thread-1     INFO  UpdateCheckFrame                  Release channel: stable
+2025-10-16 12:42:51,930 SwingWorker-pool-16-thread-1     INFO  PortalClient                      Executing GET request, url= https://api.crossovertool.com/service/software/upgrade/JavaClient?crt=20250801.256&os=OS_X&osVersion=26.0.1&brand=WorkSmart&releaseChannel=stable
+2025-10-16 12:42:52,016 SwingWorker-pool-16-thread-1     WARN  PortalClient                      The host isn't reachable, may be because of connection: api.crossovertool.com: nodename nor servname provided, or not known
+2025-10-16 12:42:53,030 SwingWorker-pool-16-thread-1     WARN  PortalClient                      The host isn't reachable, may be because of connection: api.crossovertool.com
+2025-10-16 12:42:54,036 SwingWorker-pool-16-thread-1     WARN  PortalClient                      The host isn't reachable, may be because of connection: api.crossovertool.com
+2025-10-16 12:42:55,039 SwingWorker-pool-16-thread-1     INFO  UpdateCheckFrame                  Response from webservice: null
+2025-10-16 12:42:55,074 AWT-EventQueue-0                 INFO  UpdateCheckFrame                  Done getting update info.
+2025-10-16 12:42:55,083 AWT-EventQueue-0                 INFO  UpdateCheckFrame                  current version 20250801.256
+2025-10-16 12:42:55,083 AWT-EventQueue-0                 INFO  UpdateCheckFrame                  Could not get update info, continuing...
+2025-10-16 12:42:55,083 AWT-EventQueue-0                 INFO  UpdateCheckFrame                  loading LoginFrame
+2025-10-16 12:42:55,129 AWT-EventQueue-0                 INFO  Application                       window translucency supported: true
+2025-10-16 12:42:55,512 AWT-EventQueue-0                 INFO  UpdateCheckFrame                  Signin on launch is false
+2025-10-16 12:45:36,162 SwingWorker-pool-16-thread-2     INFO  PortalClient                      Logging in...
+2025-10-16 12:45:36,171 SwingWorker-pool-16-thread-2     INFO  PortalClient                      Executing POST request, url=https://api.crossovertool.com/service/login
+2025-10-16 12:45:38,394 pool-3-thread-1                  INFO  DataCapturer                      Init data capture in logged in
+2025-10-16 12:45:38,396 pool-3-thread-2                  INFO  AbstractJob                       Scheduling job: PollsRequestJob
+2025-10-16 12:45:38,397 pool-3-thread-1                  INFO  DataCapturer                      Initializing data capturer...
+2025-10-16 12:45:38,398 pool-3-thread-1                  INFO  AbstractJob                       
+2025-10-16 12:45:38,398 pool-3-thread-1                  INFO  DataCapturer                      Starting data sync job...
+2025-10-16 12:45:38,398 pool-3-thread-1                  INFO  AbstractJob                       Scheduling job: DataSyncJob
+2025-10-16 12:45:38,404 SwingWorker-pool-16-thread-2     INFO  ServerTimeService                 Got server time: 2025-10-16 07:15:38
+2025-10-16 12:45:38,404 pool-14-thread-1                 INFO  AbstractJob                       Running job: PollsRequestJob
+2025-10-16 12:45:38,406 pool-14-thread-1                 INFO  PollsClient                       Requesting pending polls...
+2025-10-16 12:45:38,408 SwingWorker-pool-16-thread-2     INFO  PortalClient                      Executing GET request, url= https://api.crossover.com/api/tracker/sync?timezone=+05:30
+2025-10-16 12:45:38,409 pool-14-thread-1                 INFO  PortalClient                      Executing GET request, url= https://api.crossover.com/api/productivity/polls/pending
+2025-10-16 12:45:38,446 pool-3-thread-1                  INFO  AbstractJob                       
+2025-10-16 12:45:38,447 pool-3-thread-1                  INFO  DataCapturer                      Starting timecard upload job...
+2025-10-16 12:45:38,447 pool-3-thread-1                  INFO  AbstractJob                       Scheduling job: TimecardUploadJob
+2025-10-16 12:45:38,448 pool-21-thread-1                 INFO  AbstractJob                       Running job: TimecardUploadJob
+2025-10-16 12:45:38,583 AWT-EventQueue-0                 INFO  Application                       window translucency supported: true
+2025-10-16 12:45:38,830 pool-3-thread-2                  INFO  Application                       window translucency supported: true
+2025-10-16 12:45:40,708 pool-3-thread-2                  INFO  MainFrame                         Creating webcam preview pane...
+2025-10-16 12:45:40,835 pool-21-thread-1                 ERROR Timecard                          org.json.JSONException: JSONObject["events"] not found.
+2025-10-16 12:45:40,835 pool-21-thread-1                 ERROR ActivityJob                       Read incorrect timecard from Data_10_16_25_07_00_00
+2025-10-16 12:45:40,835 pool-21-thread-1                 INFO  TimecardUploadJob                 Found pending timecards: 0
+2025-10-16 12:45:44,506 pool-14-thread-1                 INFO  PollsRequestJob                   No pending polls found
+2025-10-16 12:45:53,494 SwingWorker-pool-16-thread-2     INFO  GlobalData                        Updating data...
+2025-10-16 12:45:53,508 SwingWorker-pool-16-thread-2     INFO  GlobalData                        User: 38044, team: 845, timezone: +05:30, hours today: 3:50, hours this week: 19:50
+2025-10-16 12:45:53,510 SwingWorker-pool-16-thread-2     INFO  GlobalData                        Autobot_list successfully loaded.
+2025-10-16 12:45:53,565 AWT-EventQueue-0                 INFO  LoginFrame                        Login successful.
+2025-10-16 12:45:53,567 AWT-EventQueue-0                 INFO  LoginFrame                        Starting tracking on sign in is false
+2025-10-16 12:45:53,570 Thread-5                         INFO  PortalClient                      Executing POST request, url=https://api.crossovertool.com/service/update_client_version
+2025-10-16 12:46:01,370 AWT-EventQueue-0                 INFO  MainFrame                         Starting time tracking...
+2025-10-16 12:46:01,376 pool-6-thread-1                  INFO  DataCapturer                      Data capturer::start...
+2025-10-16 12:46:01,384 SwingWorker-pool-16-thread-4     INFO  UpdateCheckFrame                  Gettinng update info...
+2025-10-16 12:46:01,389 SwingWorker-pool-16-thread-4     INFO  UpdateCheckFrame                  Release channel: stable
+2025-10-16 12:46:01,389 SwingWorker-pool-16-thread-4     INFO  PortalClient                      Executing GET request, url= https://api.crossovertool.com/service/software/upgrade/JavaClient?crt=20250801.256&os=OS_X&osVersion=26.0.1&brand=WorkSmart&releaseChannel=stable
+2025-10-16 12:46:01,430 SwingWorker-pool-16-thread-5     INFO  PortalClient                      Executing POST request, url=https://api.crossovertool.com/service/update_status
+2025-10-16 12:46:01,801 SwingWorker-pool-16-thread-4     INFO  UpdateCheckFrame                  Response from webservice: {"latestVersion":"20250801.256","latestVersionLocation":"ftp","brand":"","os":"OS_X","osVersion":"10.15.02","minimumSupportedVersion":"20250801.256","clientType":"Java","minCrtVersion":"20180608"}
+2025-10-16 12:46:01,806 SwingWorker-pool-16-thread-4     INFO  UpdateCheckFrame                  latest version - 20250801.256
+2025-10-16 12:46:01,807 SwingWorker-pool-16-thread-4     INFO  UpdateCheckFrame                  minimum supported version - 20250801.256
+2025-10-16 12:46:01,848 AWT-EventQueue-0                 INFO  UpdateCheckFrame                  Done getting update info.
+2025-10-16 12:46:01,849 AWT-EventQueue-0                 INFO  UpdateCheckFrame                  current version 20250801.256
+2025-10-16 12:46:01,849 AWT-EventQueue-0                 INFO  UpdateCheckFrame                  minimum supported version 20250801.256
+2025-10-16 12:46:01,850 AWT-EventQueue-0                 INFO  UpdateCheckFrame                  latest version 20250801.256
+2025-10-16 12:46:02,174 pool-6-thread-1                  ERROR Timecard                          org.json.JSONException: JSONObject["events"] not found.
+2025-10-16 12:46:02,176 pool-6-thread-1                  ERROR Timecard                          org.json.JSONException: JSONObject["events"] not found.
+2025-10-16 12:46:02,180 pool-6-thread-1                  ERROR DataCapturer                      Data capture started partially.
+java.lang.NullPointerException
+	at com.virtualoffice.client.datacapture.TimecardManager.getTimecardDir(TimecardManager.java:489)
+	at com.virtualoffice.client.datacapture.TimecardManager.appendContent(TimecardManager.java:547)
+	at com.virtualoffice.client.datacapture.TimecardManager.saveEvent(TimecardManager.java:152)
+	at com.virtualoffice.client.datacapture.DataCapturer.saveStartEvent(DataCapturer.java:222)
+	at com.virtualoffice.client.datacapture.DataCapturer.start(DataCapturer.java:138)
+	at com.virtualoffice.client.datacapture.DataCapturer.lambda$new$3(DataCapturer.java:83)
+	at com.virtualoffice.client.events.Event.lambda$fire$0(Event.java:33)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:748)
+2025-10-16 12:46:02,836 AWT-EventQueue-0                 INFO  MainFrame                         Status Set to online
+2025-10-16 12:46:18,151 SwingWorker-pool-16-thread-6     INFO  WebcamCaptureTask                 supportedViewSizes: []
+2025-10-16 12:46:18,159 SwingWorker-pool-16-thread-6     INFO  WebcamCaptureTask                 Webcam device: MacBook Pro Camera
+2025-10-16 12:46:18,159 SwingWorker-pool-16-thread-6     INFO  WebcamCaptureTask                 Webcam current resolution: 640x480
+2025-10-16 12:46:18,163 SwingWorker-pool-16-thread-6     INFO  WebcamCaptureTask                 Webcam supported resolutions: 1552x1552
+2025-10-16 12:46:25,472 SwingWorker-pool-16-thread-7     ERROR WebcamCaptureTask                 No webcam available.
+2025-10-16 12:46:30,686 SwingWorker-pool-16-thread-6     INFO  WebcamCaptureTask                 supportedViewSizes: []
+2025-10-16 12:46:30,689 SwingWorker-pool-16-thread-6     INFO  WebcamCaptureTask                 Webcam device: MacBook Pro Camera
+2025-10-16 12:46:30,689 SwingWorker-pool-16-thread-6     INFO  WebcamCaptureTask                 Webcam current resolution: 640x480
+2025-10-16 12:46:30,689 SwingWorker-pool-16-thread-6     INFO  WebcamCaptureTask                 Webcam supported resolutions: 1552x1552
+2025-10-16 12:46:38,224 SwingWorker-pool-16-thread-8     INFO  WebcamCaptureTask                 supportedViewSizes: []
+2025-10-16 12:46:38,226 SwingWorker-pool-16-thread-8     INFO  WebcamCaptureTask                 Webcam device: MacBook Pro Camera
+2025-10-16 12:46:38,226 SwingWorker-pool-16-thread-8     INFO  WebcamCaptureTask                 Webcam current resolution: 640x480
+2025-10-16 12:46:38,226 SwingWorker-pool-16-thread-8     INFO  WebcamCaptureTask                 Webcam supported resolutions: 1552x1552
+2025-10-16 12:47:38,413 pool-19-thread-1                 INFO  AbstractJob                       Running job: DataSyncJob
+2025-10-16 12:47:38,420 pool-19-thread-1                 INFO  DataSyncJob                       Synchronizing data
+2025-10-16 12:47:38,425 pool-19-thread-1                 INFO  PortalClient                      Executing GET request, url= https://api.crossover.com/api/tracker/sync?timezone=+05:30
+2025-10-16 12:47:59,202 pool-19-thread-1                 INFO  GlobalData                        Updating data...
+2025-10-16 12:47:59,221 pool-19-thread-1                 INFO  GlobalData                        User: 38044, team: 845, timezone: +05:30, hours today: 3:50, hours this week: 19:50
+2025-10-16 12:47:59,222 pool-19-thread-1                 INFO  GlobalData                        Autobot_list successfully loaded.
+2025-10-16 12:49:00,400 AWT-EventQueue-0                 INFO  PreferencesDialog                 Preferences Saved Successfully
+2025-10-16 12:49:09,159 AWT-EventQueue-0                 INFO  MainFrame                         Stopping time tracking...
+2025-10-16 12:49:09,161 AWT-EventQueue-0                 INFO  MainFrame                         Stopping data updater...
+2025-10-16 12:49:09,162 AWT-EventQueue-0                 INFO  MainFrame                         Stopping icon updater...
+2025-10-16 12:49:09,181 pool-7-thread-1                  INFO  DataCapturer                      Data capturer::stop...
+2025-10-16 12:49:09,185 pool-2-thread-3                  INFO  ScreenStreamJob                   Stopping screen stream job...
+2025-10-16 12:49:09,196 pool-2-thread-1                  INFO  WebcamshotJob                     Stopping webcamshot job...
+2025-10-16 12:49:09,196 pool-2-thread-2                  INFO  ScreenshotJob                     Stopping screenshot job...
+2025-10-16 12:49:09,215 pool-2-thread-3                  INFO  ScreenStreamCapture               No capture was in progress to stop
+2025-10-16 12:49:09,222 SwingWorker-pool-16-thread-1     INFO  PortalClient                      Executing POST request, url=https://api.crossovertool.com/service/update_status
+2025-10-16 12:49:09,352 pool-2-thread-4                  INFO  NativeHookService                 adding native hooks...
+2025-10-16 12:49:09,353 pool-2-thread-4                  INFO  NativeHookService                 team id: : 845
+2025-10-16 12:49:09,354 pool-2-thread-4                  INFO  NativeHookService                 app capture enabled: true
+2025-10-16 12:49:09,414 pool-2-thread-4                  INFO  ActivityJob                       Stopping activity job.
+2025-10-16 12:49:09,613 pool-7-thread-1                  ERROR Timecard                          org.json.JSONException: JSONObject["events"] not found.
+2025-10-16 12:49:09,613 pool-7-thread-1                  ERROR Timecard                          org.json.JSONException: JSONObject["events"] not found.
+2025-10-16 12:49:09,614 pool-7-thread-1                  ERROR DataCapturer                      Data capture stopped partially.
+java.lang.NullPointerException
+	at com.virtualoffice.client.datacapture.TimecardManager.getTimecardDir(TimecardManager.java:489)
+	at com.virtualoffice.client.datacapture.TimecardManager.appendContent(TimecardManager.java:547)
+	at com.virtualoffice.client.datacapture.TimecardManager.saveEvent(TimecardManager.java:152)
+	at com.virtualoffice.client.datacapture.DataCapturer.saveStopEvent(DataCapturer.java:235)
+	at com.virtualoffice.client.datacapture.DataCapturer.stop(DataCapturer.java:193)
+	at com.virtualoffice.client.datacapture.DataCapturer.lambda$new$4(DataCapturer.java:85)
+	at com.virtualoffice.client.events.Event.lambda$fire$0(Event.java:33)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:748)
+2025-10-16 12:49:11,784 AWT-EventQueue-0                 INFO  MainFrame                         Status Set to offline
+2025-10-16 12:50:38,469 pool-21-thread-2                 INFO  AbstractJob                       Running job: TimecardUploadJob
+2025-10-16 12:50:38,490 pool-21-thread-2                 ERROR Timecard                          org.json.JSONException: JSONObject["events"] not found.
+2025-10-16 12:50:38,492 pool-21-thread-2                 ERROR ActivityJob                       Read incorrect timecard from Data_10_16_25_07_00_00
+2025-10-16 12:50:38,492 pool-21-thread-2                 INFO  TimecardUploadJob                 Found pending timecards: 0
+2025-10-16 12:52:38,411 pool-19-thread-2                 INFO  AbstractJob                       Running job: DataSyncJob
+2025-10-16 12:52:38,420 pool-19-thread-2                 INFO  DataSyncJob                       Synchronizing data
+2025-10-16 12:52:38,423 pool-19-thread-2                 INFO  PortalClient                      Executing GET request, url= https://api.crossover.com/api/tracker/sync?timezone=+05:30
+2025-10-16 12:52:39,012 pool-19-thread-2                 ERROR PortalClient                      Failed in GET request #0
+java.net.SocketException: Connection reset
+	at java.net.SocketInputStream.read(SocketInputStream.java:210)
+	at java.net.SocketInputStream.read(SocketInputStream.java:141)
+	at sun.security.ssl.InputRecord.readFully(InputRecord.java:465)
+	at sun.security.ssl.InputRecord.read(InputRecord.java:503)
+	at sun.security.ssl.SSLSocketImpl.readRecord(SSLSocketImpl.java:990)
+	at sun.security.ssl.SSLSocketImpl.readDataRecord(SSLSocketImpl.java:948)
+	at sun.security.ssl.AppInputStream.read(AppInputStream.java:105)
+	at org.apache.http.impl.io.SessionInputBufferImpl.streamRead(SessionInputBufferImpl.java:139)
+	at org.apache.http.impl.io.SessionInputBufferImpl.fillBuffer(SessionInputBufferImpl.java:155)
+	at org.apache.http.impl.io.SessionInputBufferImpl.readLine(SessionInputBufferImpl.java:284)
+	at org.apache.http.impl.conn.DefaultHttpResponseParser.parseHead(DefaultHttpResponseParser.java:140)
+	at org.apache.http.impl.conn.DefaultHttpResponseParser.parseHead(DefaultHttpResponseParser.java:57)
+	at org.apache.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:261)
+	at org.apache.http.impl.DefaultBHttpClientConnection.receiveResponseHeader(DefaultBHttpClientConnection.java:165)
+	at org.apache.http.impl.conn.CPoolProxy.receiveResponseHeader(CPoolProxy.java:167)
+	at org.apache.http.protocol.HttpRequestExecutor.doReceiveResponse(HttpRequestExecutor.java:272)
+	at org.apache.http.protocol.HttpRequestExecutor.execute(HttpRequestExecutor.java:124)
+	at org.apache.http.impl.execchain.MainClientExec.execute(MainClientExec.java:271)
+	at org.apache.http.impl.execchain.ProtocolExec.execute(ProtocolExec.java:184)
+	at org.apache.http.impl.execchain.RetryExec.execute(RetryExec.java:88)
+	at org.apache.http.impl.execchain.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.http.impl.client.InternalHttpClient.doExecute(InternalHttpClient.java:184)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:82)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:107)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:55)
+	at com.virtualoffice.client.net.PortalClient.get(PortalClient.java:274)
+	at com.virtualoffice.client.datacapture.jobs.DataSyncJob.run(DataSyncJob.java:42)
+	at com.virtualoffice.client.datacapture.jobs.AbstractJob$JobRunner.run(AbstractJob.java:133)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:748)
+2025-10-16 12:52:40,542 pool-19-thread-2                 ERROR PortalClient                      Failed in GET request #1
+java.net.SocketException: Connection reset
+	at java.net.SocketInputStream.read(SocketInputStream.java:210)
+	at java.net.SocketInputStream.read(SocketInputStream.java:141)
+	at sun.security.ssl.InputRecord.readFully(InputRecord.java:465)
+	at sun.security.ssl.InputRecord.read(InputRecord.java:503)
+	at sun.security.ssl.SSLSocketImpl.readRecord(SSLSocketImpl.java:990)
+	at sun.security.ssl.SSLSocketImpl.readDataRecord(SSLSocketImpl.java:948)
+	at sun.security.ssl.AppInputStream.read(AppInputStream.java:105)
+	at org.apache.http.impl.io.SessionInputBufferImpl.streamRead(SessionInputBufferImpl.java:139)
+	at org.apache.http.impl.io.SessionInputBufferImpl.fillBuffer(SessionInputBufferImpl.java:155)
+	at org.apache.http.impl.io.SessionInputBufferImpl.readLine(SessionInputBufferImpl.java:284)
+	at org.apache.http.impl.conn.DefaultHttpResponseParser.parseHead(DefaultHttpResponseParser.java:140)
+	at org.apache.http.impl.conn.DefaultHttpResponseParser.parseHead(DefaultHttpResponseParser.java:57)
+	at org.apache.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:261)
+	at org.apache.http.impl.DefaultBHttpClientConnection.receiveResponseHeader(DefaultBHttpClientConnection.java:165)
+	at org.apache.http.impl.conn.CPoolProxy.receiveResponseHeader(CPoolProxy.java:167)
+	at org.apache.http.protocol.HttpRequestExecutor.doReceiveResponse(HttpRequestExecutor.java:272)
+	at org.apache.http.protocol.HttpRequestExecutor.execute(HttpRequestExecutor.java:124)
+	at org.apache.http.impl.execchain.MainClientExec.execute(MainClientExec.java:271)
+	at org.apache.http.impl.execchain.ProtocolExec.execute(ProtocolExec.java:184)
+	at org.apache.http.impl.execchain.RetryExec.execute(RetryExec.java:88)
+	at org.apache.http.impl.execchain.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.http.impl.client.InternalHttpClient.doExecute(InternalHttpClient.java:184)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:82)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:107)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:55)
+	at com.virtualoffice.client.net.PortalClient.get(PortalClient.java:274)
+	at com.virtualoffice.client.datacapture.jobs.DataSyncJob.run(DataSyncJob.java:42)
+	at com.virtualoffice.client.datacapture.jobs.AbstractJob$JobRunner.run(AbstractJob.java:133)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:748)
+2025-10-16 12:52:52,379 pool-19-thread-2                 INFO  GlobalData                        Updating data...
+2025-10-16 12:52:52,407 pool-19-thread-2                 INFO  GlobalData                        User: 38044, team: 845, timezone: +05:30, hours today: 3:50, hours this week: 19:50
+2025-10-16 12:52:52,413 pool-19-thread-2                 INFO  GlobalData                        Autobot_list successfully loaded.
+2025-10-16 12:55:38,424 pool-14-thread-2                 INFO  AbstractJob                       Running job: PollsRequestJob
+2025-10-16 12:55:38,432 pool-14-thread-2                 INFO  PollsClient                       Requesting pending polls...
+2025-10-16 12:55:38,434 pool-14-thread-2                 INFO  PortalClient                      Executing GET request, url= https://api.crossover.com/api/productivity/polls/pending
+2025-10-16 12:55:38,462 pool-21-thread-3                 INFO  AbstractJob                       Running job: TimecardUploadJob
+2025-10-16 12:55:38,472 pool-21-thread-3                 ERROR Timecard                          org.json.JSONException: JSONObject["events"] not found.
+2025-10-16 12:55:38,473 pool-21-thread-3                 ERROR ActivityJob                       Read incorrect timecard from Data_10_16_25_07_10_00
+2025-10-16 12:55:38,476 pool-21-thread-3                 ERROR Timecard                          org.json.JSONException: JSONObject["events"] not found.
+2025-10-16 12:55:38,476 pool-21-thread-3                 ERROR ActivityJob                       Read incorrect timecard from Data_10_16_25_07_00_00
+2025-10-16 12:55:38,477 pool-21-thread-3                 INFO  TimecardUploadJob                 Found pending timecards: 0
+2025-10-16 12:55:41,307 pool-14-thread-2                 INFO  PollsRequestJob                   No pending polls found
+2025-10-16 12:57:06,072 AWT-EventQueue-0                 INFO  MainFrame                         Starting time tracking...
+2025-10-16 12:57:06,078 pool-6-thread-3                  INFO  DataCapturer                      Data capturer::start...
+2025-10-16 12:57:06,086 SwingWorker-pool-16-thread-3     INFO  UpdateCheckFrame                  Gettinng update info...
+2025-10-16 12:57:06,092 SwingWorker-pool-16-thread-3     INFO  UpdateCheckFrame                  Release channel: stable
+2025-10-16 12:57:06,092 SwingWorker-pool-16-thread-3     INFO  PortalClient                      Executing GET request, url= https://api.crossovertool.com/service/software/upgrade/JavaClient?crt=20250801.256&os=OS_X&osVersion=26.0.1&brand=WorkSmart&releaseChannel=stable
+2025-10-16 12:57:06,121 SwingWorker-pool-16-thread-4     INFO  PortalClient                      Executing POST request, url=https://api.crossovertool.com/service/update_status
+2025-10-16 12:57:06,330 pool-6-thread-3                  ERROR Timecard                          org.json.JSONException: JSONObject["events"] not found.
+2025-10-16 12:57:06,331 pool-6-thread-3                  ERROR ActivityJob                       Read incorrect timecard from Data_10_16_25_07_10_00
+2025-10-16 12:57:06,332 pool-6-thread-3                  ERROR Timecard                          org.json.JSONException: JSONObject["events"] not found.
+2025-10-16 12:57:06,332 pool-6-thread-3                  ERROR ActivityJob                       Read incorrect timecard from Data_10_16_25_07_00_00
+2025-10-16 12:57:06,364 pool-6-thread-3                  INFO  DataCapturer                      Scheduling jobs...
+2025-10-16 12:57:06,364 pool-6-thread-3                  INFO  AbstractJob                       
+2025-10-16 12:57:06,365 pool-6-thread-3                  INFO  DataCapturer                      Team: Team{id=845, companyId='39', name='Eng.Feature', screenshotFrequency=3, webcamshotFrequency=1, isApplicationCaptureEnabled=true, isCpuUsageEnabled=false, isKeylogEnabled=false, sessionTimeOutMinutes=30, isMediaCaptureEnabled=true, alwaysOnTracking=false, isCameraCaptureEnabled=false, isMicrophoneCaptureEnabled=false, isCameraGeofencedCaptureEnabled=false, isMicrophoneGeofencedCaptureEnabled=false, isDisableBlocker=false, isAiAssistEnabled=false}
+2025-10-16 12:57:06,365 pool-6-thread-3                  INFO  AbstractJob                       
+2025-10-16 12:57:06,365 pool-6-thread-3                  INFO  AbstractJob                       
+2025-10-16 12:57:06,365 pool-6-thread-3                  INFO  DataCapturer                      Application capture enabled: true
+2025-10-16 12:57:06,365 pool-6-thread-3                  INFO  DataCapturer                      Starting jobs...
+2025-10-16 12:57:06,406 pool-6-thread-3                  INFO  NativeHookService                 Global key hook successfully registered
+2025-10-16 12:57:06,413 pool-6-thread-3                  INFO  AbstractJob                       Scheduling job: ActivityJob
+2025-10-16 12:57:06,416 pool-6-thread-3                  INFO  ScreenshotJob                     Starting screenshot job...
+2025-10-16 12:57:06,421 pool-6-thread-3                  INFO  WebcamshotJob                     Starting webcamshot job...
+2025-10-16 12:57:06,425 pool-6-thread-3                  INFO  AbstractJob                       Scheduling job: LogFileUploadJob
+2025-10-16 12:57:06,425 pool-6-thread-3                  INFO  ScreenStreamJob                   Starting screen stream job...
+2025-10-16 12:57:06,427 pool-6-thread-3                  INFO  ScreenStreamCapture               Starting video capture from all screens
+2025-10-16 12:57:06,429 pool-1-thread-1                  INFO  DataCapturer                      Low data mode status: true
+2025-10-16 12:57:07,440 AWT-EventQueue-0                 INFO  MainFrame                         Stopping time tracking...
+2025-10-16 12:57:07,441 AWT-EventQueue-0                 INFO  MainFrame                         Stopping data updater...
+2025-10-16 12:57:07,441 AWT-EventQueue-0                 INFO  MainFrame                         Stopping icon updater...
+2025-10-16 12:57:07,489 SwingWorker-pool-16-thread-7     INFO  PortalClient                      Executing POST request, url=https://api.crossovertool.com/service/update_status
+2025-10-16 12:57:07,939 SwingWorker-pool-16-thread-3     INFO  UpdateCheckFrame                  Response from webservice: {"latestVersion":"20250801.256","latestVersionLocation":"ftp","brand":"","os":"OS_X","osVersion":"10.15.02","minimumSupportedVersion":"20250801.256","clientType":"Java","minCrtVersion":"20180608"}
+2025-10-16 12:57:07,940 SwingWorker-pool-16-thread-3     INFO  UpdateCheckFrame                  latest version - 20250801.256
+2025-10-16 12:57:07,940 SwingWorker-pool-16-thread-3     INFO  UpdateCheckFrame                  minimum supported version - 20250801.256
+2025-10-16 12:57:07,978 AWT-EventQueue-0                 INFO  UpdateCheckFrame                  Done getting update info.
+2025-10-16 12:57:07,979 AWT-EventQueue-0                 INFO  UpdateCheckFrame                  current version 20250801.256
+2025-10-16 12:57:07,979 AWT-EventQueue-0                 INFO  UpdateCheckFrame                  minimum supported version 20250801.256
+2025-10-16 12:57:07,979 AWT-EventQueue-0                 INFO  UpdateCheckFrame                  latest version 20250801.256
+2025-10-16 12:57:07,979 AWT-EventQueue-0                 INFO  MainFrame                         Status Set to online
+2025-10-16 12:57:08,397 pool-6-thread-3                  INFO  AbstractJob                       Scheduling job: ScreenStreamJob
+2025-10-16 12:57:08,397 pool-6-thread-3                  INFO  DataCapturer                      Data capture started.
+2025-10-16 12:57:08,397 pool-37-thread-1                 INFO  ScreenStreamCapture               Capturing screen: display-1 1512x982
+2025-10-16 12:57:08,399 pool-7-thread-3                  INFO  DataCapturer                      Data capturer::stop...
+2025-10-16 12:57:08,400 pool-2-thread-6                  INFO  WebcamshotJob                     Stopping webcamshot job...
+2025-10-16 12:57:08,401 pool-2-thread-8                  INFO  ScreenStreamJob                   Stopping screen stream job...
+2025-10-16 12:57:08,401 pool-2-thread-9                  INFO  ActivityJob                       Stopping activity job.
+2025-10-16 12:57:08,400 pool-2-thread-7                  INFO  ScreenshotJob                     Stopping screenshot job...
+2025-10-16 12:57:08,403 pool-2-thread-8                  INFO  ScreenStreamCapture               Stopping video capture
+2025-10-16 12:57:08,416 pool-2-thread-7                  INFO  ActivityJob                       readTimecardFromPath done:/Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_20_00/json07_20_00.dcj
+2025-10-16 12:57:08,417 pool-2-thread-6                  INFO  ActivityJob                       readTimecardFromPath done:/Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_20_00/json07_20_00.dcj
+2025-10-16 12:57:08,425 pool-33-thread-1                 INFO  ScreenshotJob                     ScreenshotJob build event
+2025-10-16 12:57:08,518 pool-31-thread-1                 INFO  WebcamshotJob                     WebcamshotJob build event
+2025-10-16 12:57:08,623 AWT-EventQueue-0                 INFO  MainFrame                         Status Set to offline
+2025-10-16 12:57:08,685 pool-7-thread-3                  INFO  ActivityJob                       readTimecardFromPath done:/Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_20_00/json07_20_00.dcj
+2025-10-16 12:57:08,686 pool-7-thread-3                  INFO  ActivityJob                       readTimecardFromPath done:/Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_20_00/json07_20_00.dcj
+2025-10-16 12:57:08,687 pool-7-thread-3                  INFO  DataCapturer                      Data capture stopped.
+2025-10-16 12:57:08,703 AWT-EventQueue-0                 INFO  MainFrame                         Starting time tracking...
+2025-10-16 12:57:08,706 pool-6-thread-3                  INFO  DataCapturer                      Data capturer::start...
+2025-10-16 12:57:08,753 SwingWorker-pool-16-thread-8     INFO  PortalClient                      Executing POST request, url=https://api.crossovertool.com/service/update_status
+2025-10-16 12:57:08,899 pool-6-thread-3                  INFO  ActivityJob                       readTimecardFromPath done:/Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_20_00/json07_20_00.dcj
+2025-10-16 12:57:08,902 pool-6-thread-3                  INFO  ActivityJob                       readTimecardFromPath done:/Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_20_00/json07_20_00.dcj
+2025-10-16 12:57:08,903 pool-6-thread-3                  INFO  DataCapturer                      Scheduling jobs...
+2025-10-16 12:57:08,903 pool-6-thread-3                  INFO  AbstractJob                       
+2025-10-16 12:57:08,904 pool-6-thread-3                  INFO  DataCapturer                      Team: Team{id=845, companyId='39', name='Eng.Feature', screenshotFrequency=3, webcamshotFrequency=1, isApplicationCaptureEnabled=true, isCpuUsageEnabled=false, isKeylogEnabled=false, sessionTimeOutMinutes=30, isMediaCaptureEnabled=true, alwaysOnTracking=false, isCameraCaptureEnabled=false, isMicrophoneCaptureEnabled=false, isCameraGeofencedCaptureEnabled=false, isMicrophoneGeofencedCaptureEnabled=false, isDisableBlocker=false, isAiAssistEnabled=false}
+2025-10-16 12:57:08,904 pool-6-thread-3                  INFO  AbstractJob                       
+2025-10-16 12:57:08,904 pool-6-thread-3                  INFO  AbstractJob                       
+2025-10-16 12:57:08,904 pool-6-thread-3                  INFO  DataCapturer                      Application capture enabled: true
+2025-10-16 12:57:08,904 pool-6-thread-3                  INFO  DataCapturer                      Starting jobs...
+2025-10-16 12:57:08,907 pool-6-thread-3                  INFO  NativeHookService                 Global key hook successfully registered
+2025-10-16 12:57:08,908 pool-6-thread-3                  INFO  AbstractJob                       Scheduling job: ActivityJob
+2025-10-16 12:57:08,908 pool-6-thread-3                  INFO  ScreenshotJob                     Starting screenshot job...
+2025-10-16 12:57:09,193 AWT-EventQueue-0                 INFO  MainFrame                         Status Set to online
+2025-10-16 12:57:09,197 AWT-EventQueue-0                 INFO  MainFrame                         Stopping time tracking...
+2025-10-16 12:57:09,197 AWT-EventQueue-0                 INFO  MainFrame                         Stopping data updater...
+2025-10-16 12:57:09,197 AWT-EventQueue-0                 INFO  MainFrame                         Stopping icon updater...
+2025-10-16 12:57:09,244 SwingWorker-pool-16-thread-10    INFO  PortalClient                      Executing POST request, url=https://api.crossovertool.com/service/update_status
+2025-10-16 12:57:09,678 AWT-EventQueue-0                 INFO  MainFrame                         Starting time tracking...
+2025-10-16 12:57:09,688 AWT-EventQueue-0                 INFO  MainFrame                         Status Set to offline
+2025-10-16 12:57:09,694 SwingWorker-pool-16-thread-2     INFO  PortalClient                      Executing POST request, url=https://api.crossovertool.com/service/update_status
+2025-10-16 12:57:10,118 AWT-EventQueue-0                 INFO  MainFrame                         Stopping time tracking...
+2025-10-16 12:57:10,118 AWT-EventQueue-0                 INFO  MainFrame                         Stopping data updater...
+2025-10-16 12:57:10,118 AWT-EventQueue-0                 INFO  MainFrame                         Stopping icon updater...
+2025-10-16 12:57:10,144 AWT-EventQueue-0                 INFO  MainFrame                         Status Set to online
+2025-10-16 12:57:10,145 SwingWorker-pool-16-thread-3     INFO  PortalClient                      Executing POST request, url=https://api.crossovertool.com/service/update_status
+2025-10-16 12:57:10,551 pool-33-thread-1                 INFO  ScreenshotJob                     ScreenshotJob save events
+2025-10-16 12:57:10,553 pool-6-thread-3                  INFO  WebcamshotJob                     Starting webcamshot job...
+2025-10-16 12:57:10,558 pool-6-thread-3                  INFO  AbstractJob                       Scheduling job: LogFileUploadJob
+2025-10-16 12:57:10,558 pool-6-thread-3                  INFO  DataCapturer                      Data capture started.
+2025-10-16 12:57:10,559 pool-7-thread-3                  INFO  DataCapturer                      Data capturer::stop...
+2025-10-16 12:57:10,560 pool-2-thread-7                  INFO  WebcamshotJob                     Stopping webcamshot job...
+2025-10-16 12:57:10,561 pool-2-thread-7                  INFO  AbstractImageCaptureJob           Image capture in stop is in progress.
+2025-10-16 12:57:10,560 pool-2-thread-9                  INFO  ActivityJob                       Stopping activity job.
+2025-10-16 12:57:10,560 pool-2-thread-8                  INFO  ScreenStreamJob                   Stopping screen stream job...
+2025-10-16 12:57:10,560 pool-2-thread-6                  INFO  ScreenshotJob                     Stopping screenshot job...
+2025-10-16 12:57:10,561 pool-2-thread-8                  INFO  ScreenStreamCapture               No capture was in progress to stop
+2025-10-16 12:57:10,561 pool-2-thread-6                  INFO  AbstractImageCaptureJob           Image capture in stop is in progress.
+2025-10-16 12:57:10,580 pool-33-thread-1                 INFO  ActivityJob                       readTimecardFromPath done:/Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_20_00/json07_20_00.dcj
+2025-10-16 12:57:10,676 AWT-EventQueue-0                 INFO  MainFrame                         Status Set to offline
+2025-10-16 12:57:10,768 pool-7-thread-3                  INFO  ActivityJob                       readTimecardFromPath done:/Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_20_00/json07_20_00.dcj
+2025-10-16 12:57:10,770 pool-7-thread-3                  INFO  ActivityJob                       readTimecardFromPath done:/Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_20_00/json07_20_00.dcj
+2025-10-16 12:57:10,770 pool-7-thread-3                  INFO  DataCapturer                      Data capture stopped.
+2025-10-16 12:57:10,770 pool-6-thread-4                  INFO  DataCapturer                      Data capturer::start...
+2025-10-16 12:57:10,947 pool-6-thread-4                  INFO  ActivityJob                       readTimecardFromPath done:/Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_20_00/json07_20_00.dcj
+2025-10-16 12:57:10,949 pool-6-thread-4                  INFO  ActivityJob                       readTimecardFromPath done:/Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_20_00/json07_20_00.dcj
+2025-10-16 12:57:10,950 pool-6-thread-4                  INFO  DataCapturer                      Scheduling jobs...
+2025-10-16 12:57:10,950 pool-6-thread-4                  INFO  AbstractJob                       
+2025-10-16 12:57:10,950 pool-6-thread-4                  INFO  DataCapturer                      Team: Team{id=845, companyId='39', name='Eng.Feature', screenshotFrequency=3, webcamshotFrequency=1, isApplicationCaptureEnabled=true, isCpuUsageEnabled=false, isKeylogEnabled=false, sessionTimeOutMinutes=30, isMediaCaptureEnabled=true, alwaysOnTracking=false, isCameraCaptureEnabled=false, isMicrophoneCaptureEnabled=false, isCameraGeofencedCaptureEnabled=false, isMicrophoneGeofencedCaptureEnabled=false, isDisableBlocker=false, isAiAssistEnabled=false}
+2025-10-16 12:57:10,950 pool-6-thread-4                  INFO  AbstractJob                       
+2025-10-16 12:57:10,950 pool-6-thread-4                  INFO  AbstractJob                       
+2025-10-16 12:57:10,950 pool-6-thread-4                  INFO  DataCapturer                      Application capture enabled: true
+2025-10-16 12:57:10,950 pool-6-thread-4                  INFO  DataCapturer                      Starting jobs...
+2025-10-16 12:57:11,669 pool-31-thread-1                 INFO  WebcamCaptureTask                 supportedViewSizes: []
+2025-10-16 12:57:11,670 pool-31-thread-1                 INFO  WebcamCaptureTask                 Webcam device: MacBook Pro Camera
+2025-10-16 12:57:11,670 pool-31-thread-1                 INFO  WebcamCaptureTask                 Webcam current resolution: 640x480
+2025-10-16 12:57:11,670 pool-31-thread-1                 INFO  WebcamCaptureTask                 Webcam supported resolutions: 1552x1552
+2025-10-16 12:57:12,072 AWT-EventQueue-0                 INFO  MainFrame                         Starting time tracking...
+2025-10-16 12:57:12,094 pool-6-thread-4                  INFO  NativeHookService                 Global key hook successfully registered
+2025-10-16 12:57:12,094 pool-6-thread-4                  INFO  AbstractJob                       Scheduling job: ActivityJob
+2025-10-16 12:57:12,095 pool-6-thread-4                  INFO  ScreenshotJob                     Starting screenshot job...
+2025-10-16 12:57:12,095 pool-6-thread-4                  INFO  WebcamshotJob                     Starting webcamshot job...
+2025-10-16 12:57:12,095 pool-6-thread-4                  INFO  AbstractJob                       Scheduling job: LogFileUploadJob
+2025-10-16 12:57:12,095 pool-6-thread-4                  INFO  ScreenStreamJob                   Stopping screen stream job...
+2025-10-16 12:57:12,095 pool-6-thread-4                  INFO  ScreenStreamCapture               No capture was in progress to stop
+2025-10-16 12:57:12,095 pool-6-thread-4                  INFO  DataCapturer                      Data capture started.
+2025-10-16 12:57:12,095 pool-7-thread-4                  INFO  DataCapturer                      Data capturer::stop...
+2025-10-16 12:57:12,096 pool-2-thread-6                  INFO  WebcamshotJob                     Stopping webcamshot job...
+2025-10-16 12:57:12,097 pool-2-thread-6                  INFO  AbstractImageCaptureJob           Image capture in stop is in progress.
+2025-10-16 12:57:12,096 pool-2-thread-9                  INFO  ActivityJob                       Stopping activity job.
+2025-10-16 12:57:12,096 pool-2-thread-8                  INFO  ScreenshotJob                     Stopping screenshot job...
+2025-10-16 12:57:12,096 pool-2-thread-10                 INFO  ScreenStreamJob                   Stopping screen stream job...
+2025-10-16 12:57:12,097 pool-2-thread-10                 INFO  ScreenStreamCapture               No capture was in progress to stop
+2025-10-16 12:57:12,104 pool-2-thread-8                  INFO  ActivityJob                       readTimecardFromPath done:/Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_20_00/json07_20_00.dcj
+2025-10-16 12:57:12,120 SwingWorker-pool-16-thread-7     INFO  PortalClient                      Executing POST request, url=https://api.crossovertool.com/service/update_status
+2025-10-16 12:57:12,331 AWT-EventQueue-0                 INFO  MainFrame                         Stopping time tracking...
+2025-10-16 12:57:12,331 AWT-EventQueue-0                 INFO  MainFrame                         Stopping data updater...
+2025-10-16 12:57:12,331 AWT-EventQueue-0                 INFO  MainFrame                         Stopping icon updater...
+2025-10-16 12:57:12,371 SwingWorker-pool-16-thread-8     INFO  PortalClient                      Executing POST request, url=https://api.crossovertool.com/service/update_status
+2025-10-16 12:57:12,428 pool-23-thread-1                 INFO  ActivityJob                       Saved an image to /Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_20_00/screenshot_07_27_08.dcs
+2025-10-16 12:57:12,430 pool-7-thread-4                  INFO  ActivityJob                       readTimecardFromPath done:/Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_20_00/json07_20_00.dcj
+2025-10-16 12:57:12,431 pool-7-thread-4                  INFO  ActivityJob                       readTimecardFromPath done:/Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_20_00/json07_20_00.dcj
+2025-10-16 12:57:12,432 pool-7-thread-4                  INFO  DataCapturer                      Data capture stopped.
+2025-10-16 12:57:12,432 pool-6-thread-3                  INFO  DataCapturer                      Data capturer::start...
+2025-10-16 12:57:12,538 AWT-EventQueue-0                 INFO  MainFrame                         Starting time tracking...
+2025-10-16 12:57:12,579 SwingWorker-pool-16-thread-10    INFO  PortalClient                      Executing POST request, url=https://api.crossovertool.com/service/update_status
+2025-10-16 12:57:12,630 pool-6-thread-3                  INFO  ActivityJob                       readTimecardFromPath done:/Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_20_00/json07_20_00.dcj
+2025-10-16 12:57:12,631 pool-6-thread-3                  INFO  ActivityJob                       readTimecardFromPath done:/Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_20_00/json07_20_00.dcj
+2025-10-16 12:57:12,632 pool-6-thread-3                  INFO  DataCapturer                      Scheduling jobs...
+2025-10-16 12:57:12,632 pool-6-thread-3                  INFO  AbstractJob                       
+2025-10-16 12:57:12,632 pool-6-thread-3                  INFO  DataCapturer                      Team: Team{id=845, companyId='39', name='Eng.Feature', screenshotFrequency=3, webcamshotFrequency=1, isApplicationCaptureEnabled=true, isCpuUsageEnabled=false, isKeylogEnabled=false, sessionTimeOutMinutes=30, isMediaCaptureEnabled=true, alwaysOnTracking=false, isCameraCaptureEnabled=false, isMicrophoneCaptureEnabled=false, isCameraGeofencedCaptureEnabled=false, isMicrophoneGeofencedCaptureEnabled=false, isDisableBlocker=false, isAiAssistEnabled=false}
+2025-10-16 12:57:12,632 pool-6-thread-3                  INFO  AbstractJob                       
+2025-10-16 12:57:12,632 pool-6-thread-3                  INFO  AbstractJob                       
+2025-10-16 12:57:12,632 pool-6-thread-3                  INFO  DataCapturer                      Application capture enabled: true
+2025-10-16 12:57:12,632 pool-6-thread-3                  INFO  DataCapturer                      Starting jobs...
+2025-10-16 12:57:12,633 pool-6-thread-3                  INFO  NativeHookService                 Global key hook successfully registered
+2025-10-16 12:57:12,633 pool-6-thread-3                  INFO  AbstractJob                       Scheduling job: ActivityJob
+2025-10-16 12:57:12,633 pool-6-thread-3                  INFO  ScreenshotJob                     Starting screenshot job...
+2025-10-16 12:57:12,633 pool-6-thread-3                  INFO  WebcamshotJob                     Starting webcamshot job...
+2025-10-16 12:57:12,633 pool-6-thread-3                  INFO  AbstractJob                       Scheduling job: LogFileUploadJob
+2025-10-16 12:57:12,633 pool-6-thread-3                  INFO  ScreenStreamJob                   Stopping screen stream job...
+2025-10-16 12:57:12,633 pool-6-thread-3                  INFO  ScreenStreamCapture               No capture was in progress to stop
+2025-10-16 12:57:12,633 pool-6-thread-3                  INFO  DataCapturer                      Data capture started.
+2025-10-16 12:57:12,633 pool-7-thread-3                  INFO  DataCapturer                      Data capturer::stop...
+2025-10-16 12:57:12,635 pool-2-thread-6                  INFO  ActivityJob                       Stopping activity job.
+2025-10-16 12:57:12,635 pool-2-thread-9                  INFO  ScreenStreamJob                   Stopping screen stream job...
+2025-10-16 12:57:12,635 pool-2-thread-8                  INFO  WebcamshotJob                     Stopping webcamshot job...
+2025-10-16 12:57:12,636 pool-2-thread-8                  INFO  AbstractImageCaptureJob           Image capture in stop is in progress.
+2025-10-16 12:57:12,636 pool-2-thread-10                 INFO  ScreenshotJob                     Stopping screenshot job...
+2025-10-16 12:57:12,636 pool-2-thread-9                  INFO  ScreenStreamCapture               No capture was in progress to stop
+2025-10-16 12:57:12,644 pool-2-thread-10                 INFO  ActivityJob                       readTimecardFromPath done:/Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_20_00/json07_20_00.dcj
+2025-10-16 12:57:12,750 AWT-EventQueue-0                 INFO  MainFrame                         Status Set to online
+2025-10-16 12:57:12,765 AWT-EventQueue-0                 INFO  MainFrame                         Stopping time tracking...
+2025-10-16 12:57:12,766 AWT-EventQueue-0                 INFO  MainFrame                         Stopping data updater...
+2025-10-16 12:57:12,766 AWT-EventQueue-0                 INFO  MainFrame                         Stopping icon updater...
+2025-10-16 12:57:12,808 AWT-EventQueue-0                 INFO  MainFrame                         Status Set to offline
+2025-10-16 12:57:12,809 SwingWorker-pool-16-thread-2     INFO  PortalClient                      Executing POST request, url=https://api.crossovertool.com/service/update_status
+2025-10-16 12:57:12,846 pool-7-thread-3                  INFO  ActivityJob                       readTimecardFromPath done:/Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_20_00/json07_20_00.dcj
+2025-10-16 12:57:12,852 pool-7-thread-3                  INFO  ActivityJob                       readTimecardFromPath done:/Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_20_00/json07_20_00.dcj
+2025-10-16 12:57:12,854 pool-7-thread-3                  INFO  DataCapturer                      Data capture stopped.
+2025-10-16 12:57:12,854 pool-6-thread-4                  INFO  DataCapturer                      Data capturer::start...
+2025-10-16 12:57:12,980 AWT-EventQueue-0                 INFO  MainFrame                         Starting time tracking...
+2025-10-16 12:57:13,030 SwingWorker-pool-16-thread-3     INFO  PortalClient                      Executing POST request, url=https://api.crossovertool.com/service/update_status
+2025-10-16 12:57:13,096 pool-6-thread-4                  INFO  ActivityJob                       readTimecardFromPath done:/Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_20_00/json07_20_00.dcj
+2025-10-16 12:57:13,100 pool-6-thread-4                  INFO  ActivityJob                       readTimecardFromPath done:/Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_20_00/json07_20_00.dcj
+2025-10-16 12:57:13,101 pool-6-thread-4                  INFO  DataCapturer                      Scheduling jobs...
+2025-10-16 12:57:13,101 pool-6-thread-4                  INFO  AbstractJob                       
+2025-10-16 12:57:13,101 pool-6-thread-4                  INFO  DataCapturer                      Team: Team{id=845, companyId='39', name='Eng.Feature', screenshotFrequency=3, webcamshotFrequency=1, isApplicationCaptureEnabled=true, isCpuUsageEnabled=false, isKeylogEnabled=false, sessionTimeOutMinutes=30, isMediaCaptureEnabled=true, alwaysOnTracking=false, isCameraCaptureEnabled=false, isMicrophoneCaptureEnabled=false, isCameraGeofencedCaptureEnabled=false, isMicrophoneGeofencedCaptureEnabled=false, isDisableBlocker=false, isAiAssistEnabled=false}
+2025-10-16 12:57:13,101 pool-6-thread-4                  INFO  AbstractJob                       
+2025-10-16 12:57:13,101 pool-6-thread-4                  INFO  AbstractJob                       
+2025-10-16 12:57:13,101 pool-6-thread-4                  INFO  DataCapturer                      Application capture enabled: true
+2025-10-16 12:57:13,101 pool-6-thread-4                  INFO  DataCapturer                      Starting jobs...
+2025-10-16 12:57:13,103 pool-6-thread-4                  INFO  NativeHookService                 Global key hook successfully registered
+2025-10-16 12:57:13,103 pool-6-thread-4                  INFO  AbstractJob                       Scheduling job: ActivityJob
+2025-10-16 12:57:13,103 pool-6-thread-4                  INFO  ScreenshotJob                     Starting screenshot job...
+2025-10-16 12:57:13,104 pool-6-thread-4                  INFO  WebcamshotJob                     Starting webcamshot job...
+2025-10-16 12:57:13,105 pool-6-thread-4                  INFO  AbstractJob                       Scheduling job: LogFileUploadJob
+2025-10-16 12:57:13,105 pool-6-thread-4                  INFO  ScreenStreamJob                   Stopping screen stream job...
+2025-10-16 12:57:13,105 pool-6-thread-4                  INFO  ScreenStreamCapture               No capture was in progress to stop
+2025-10-16 12:57:13,105 pool-6-thread-4                  INFO  DataCapturer                      Data capture started.
+2025-10-16 12:57:13,105 pool-7-thread-4                  INFO  DataCapturer                      Data capturer::stop...
+2025-10-16 12:57:13,107 pool-2-thread-6                  INFO  ScreenshotJob                     Stopping screenshot job...
+2025-10-16 12:57:13,107 pool-2-thread-10                 INFO  WebcamshotJob                     Stopping webcamshot job...
+2025-10-16 12:57:13,107 pool-2-thread-10                 INFO  AbstractImageCaptureJob           Image capture in stop is in progress.
+2025-10-16 12:57:13,107 pool-2-thread-7                  INFO  ScreenStreamJob                   Stopping screen stream job...
+2025-10-16 12:57:13,107 pool-2-thread-7                  INFO  ScreenStreamCapture               No capture was in progress to stop
+2025-10-16 12:57:13,107 pool-2-thread-9                  INFO  ActivityJob                       Stopping activity job.
+2025-10-16 12:57:13,112 pool-2-thread-6                  INFO  ActivityJob                       readTimecardFromPath done:/Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_20_00/json07_20_00.dcj
+2025-10-16 12:57:13,190 AWT-EventQueue-0                 INFO  MainFrame                         Stopping time tracking...
+2025-10-16 12:57:13,190 AWT-EventQueue-0                 INFO  MainFrame                         Stopping data updater...
+2025-10-16 12:57:13,190 AWT-EventQueue-0                 INFO  MainFrame                         Stopping icon updater...
+2025-10-16 12:57:13,227 SwingWorker-pool-16-thread-6     INFO  PortalClient                      Executing POST request, url=https://api.crossovertool.com/service/update_status
+2025-10-16 12:57:13,343 pool-7-thread-4                  INFO  ActivityJob                       readTimecardFromPath done:/Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_20_00/json07_20_00.dcj
+2025-10-16 12:57:13,347 pool-7-thread-4                  INFO  ActivityJob                       readTimecardFromPath done:/Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_20_00/json07_20_00.dcj
+2025-10-16 12:57:13,348 pool-7-thread-4                  INFO  DataCapturer                      Data capture stopped.
+2025-10-16 12:57:13,348 pool-6-thread-3                  INFO  DataCapturer                      Data capturer::start...
+2025-10-16 12:57:13,482 AWT-EventQueue-0                 INFO  MainFrame                         Status Set to online
+2025-10-16 12:57:13,554 pool-6-thread-3                  INFO  ActivityJob                       readTimecardFromPath done:/Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_20_00/json07_20_00.dcj
+2025-10-16 12:57:13,557 pool-6-thread-3                  INFO  ActivityJob                       readTimecardFromPath done:/Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_20_00/json07_20_00.dcj
+2025-10-16 12:57:13,557 pool-6-thread-3                  INFO  DataCapturer                      Scheduling jobs...
+2025-10-16 12:57:13,557 pool-6-thread-3                  INFO  AbstractJob                       
+2025-10-16 12:57:13,557 pool-6-thread-3                  INFO  DataCapturer                      Team: Team{id=845, companyId='39', name='Eng.Feature', screenshotFrequency=3, webcamshotFrequency=1, isApplicationCaptureEnabled=true, isCpuUsageEnabled=false, isKeylogEnabled=false, sessionTimeOutMinutes=30, isMediaCaptureEnabled=true, alwaysOnTracking=false, isCameraCaptureEnabled=false, isMicrophoneCaptureEnabled=false, isCameraGeofencedCaptureEnabled=false, isMicrophoneGeofencedCaptureEnabled=false, isDisableBlocker=false, isAiAssistEnabled=false}
+2025-10-16 12:57:13,557 pool-6-thread-3                  INFO  AbstractJob                       
+2025-10-16 12:57:13,557 pool-6-thread-3                  INFO  AbstractJob                       
+2025-10-16 12:57:13,557 pool-6-thread-3                  INFO  DataCapturer                      Application capture enabled: true
+2025-10-16 12:57:13,557 pool-6-thread-3                  INFO  DataCapturer                      Starting jobs...
+2025-10-16 12:57:13,558 pool-6-thread-3                  INFO  NativeHookService                 Global key hook successfully registered
+2025-10-16 12:57:13,558 pool-6-thread-3                  INFO  AbstractJob                       Scheduling job: ActivityJob
+2025-10-16 12:57:13,558 pool-6-thread-3                  INFO  ScreenshotJob                     Starting screenshot job...
+2025-10-16 12:57:13,558 pool-6-thread-3                  INFO  WebcamshotJob                     Starting webcamshot job...
+2025-10-16 12:57:13,558 pool-6-thread-3                  INFO  AbstractJob                       Scheduling job: LogFileUploadJob
+2025-10-16 12:57:13,558 pool-6-thread-3                  INFO  DataCapturer                      Data capture started.
+2025-10-16 12:57:13,558 pool-7-thread-3                  INFO  DataCapturer                      Data capturer::stop...
+2025-10-16 12:57:13,560 pool-2-thread-6                  INFO  WebcamshotJob                     Stopping webcamshot job...
+2025-10-16 12:57:13,560 pool-2-thread-7                  INFO  ActivityJob                       Stopping activity job.
+2025-10-16 12:57:13,560 pool-2-thread-8                  INFO  ScreenStreamJob                   Stopping screen stream job...
+2025-10-16 12:57:13,560 pool-2-thread-8                  INFO  ScreenStreamCapture               No capture was in progress to stop
+2025-10-16 12:57:13,560 pool-2-thread-9                  INFO  ScreenshotJob                     Stopping screenshot job...
+2025-10-16 12:57:13,560 pool-2-thread-6                  INFO  AbstractImageCaptureJob           Image capture in stop is in progress.
+2025-10-16 12:57:13,562 pool-2-thread-9                  INFO  ActivityJob                       readTimecardFromPath done:/Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_20_00/json07_20_00.dcj
+2025-10-16 12:57:13,766 pool-7-thread-3                  INFO  ActivityJob                       readTimecardFromPath done:/Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_20_00/json07_20_00.dcj
+2025-10-16 12:57:13,768 pool-7-thread-3                  INFO  ActivityJob                       readTimecardFromPath done:/Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_20_00/json07_20_00.dcj
+2025-10-16 12:57:13,768 pool-7-thread-3                  INFO  DataCapturer                      Data capture stopped.
+2025-10-16 12:57:18,257 AWT-EventQueue-0                 INFO  MainFrame                         Status Set to offline
+2025-10-16 12:57:18,258 AWT-EventQueue-0                 INFO  MainFrame                         Status Set to online
+2025-10-16 12:57:18,258 AWT-EventQueue-0                 INFO  MainFrame                         Status Set to offline
+2025-10-16 12:57:19,759 pool-31-thread-1                 INFO  WebcamshotJob                     WebcamshotJob save event
+2025-10-16 12:57:19,762 pool-31-thread-1                 INFO  ActivityJob                       readTimecardFromPath done:/Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_20_00/json07_20_00.dcj
+2025-10-16 12:57:19,876 pool-23-thread-1                 INFO  ActivityJob                       Saved an image to /Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_20_00/webcam_07_27_08.dcw
+2025-10-16 12:57:38,416 pool-19-thread-3                 INFO  AbstractJob                       Running job: DataSyncJob
+2025-10-16 12:57:38,421 pool-19-thread-3                 INFO  DataSyncJob                       Synchronizing data
+2025-10-16 12:57:38,423 pool-19-thread-3                 INFO  PortalClient                      Executing GET request, url= https://api.crossover.com/api/tracker/sync?timezone=+05:30
+2025-10-16 12:57:43,913 pool-19-thread-3                 INFO  GlobalData                        Updating data...
+2025-10-16 12:57:43,926 pool-19-thread-3                 INFO  GlobalData                        User: 38044, team: 845, timezone: +05:30, hours today: 3:50, hours this week: 19:50
+2025-10-16 12:57:43,926 pool-19-thread-3                 INFO  GlobalData                        Autobot_list successfully loaded.
+2025-10-16 12:58:09,925 AWT-EventQueue-0                 INFO  PreferencesDialog                 Preferences Saved Successfully
+2025-10-16 13:00:38,473 pool-21-thread-4                 INFO  AbstractJob                       Running job: TimecardUploadJob
+2025-10-16 13:00:38,508 pool-21-thread-4                 ERROR Timecard                          org.json.JSONException: JSONObject["events"] not found.
+2025-10-16 13:00:38,509 pool-21-thread-4                 ERROR ActivityJob                       Read incorrect timecard from Data_10_16_25_07_10_00
+2025-10-16 13:00:38,511 pool-21-thread-4                 ERROR Timecard                          org.json.JSONException: JSONObject["events"] not found.
+2025-10-16 13:00:38,511 pool-21-thread-4                 ERROR ActivityJob                       Read incorrect timecard from Data_10_16_25_07_00_00
+2025-10-16 13:00:38,511 pool-21-thread-4                 INFO  TimecardUploadJob                 Found pending timecards: 0
+2025-10-16 13:02:19,242 Thread-2                         INFO  Application                       Shutting down.
+2025-10-16 13:02:27,172 main                             INFO  Application                       Use JavaCvDriver for os:26.0.1
+2025-10-16 13:02:27,205 main                             INFO  DataCapturer                      DataCapturer Step1
+2025-10-16 13:02:27,212 main                             INFO  DataCapturer                      DataCapturer Step2
+2025-10-16 13:02:27,212 main                             INFO  DataCapturer                      DataCapturer Step3
+2025-10-16 13:02:27,212 main                             INFO  DataCapturer                      DataCapturer Step4
+2025-10-16 13:02:27,212 main                             INFO  DataCapturer                      DataCapturer Step5
+2025-10-16 13:02:27,213 main                             INFO  DataCapturer                      DataCapturer Step6
+2025-10-16 13:02:27,213 main                             INFO  DataCapturer                      DataCapturer Step7
+2025-10-16 13:02:27,213 main                             INFO  DataCapturer                      DataCapturer initialized
+2025-10-16 13:02:27,616 main                             INFO  AbstractJob                       
+2025-10-16 13:02:29,506 main                             INFO  Application                       Adding shutdown hook...
+2025-10-16 13:02:29,506 main                             INFO  Application                       Starting...
+2025-10-16 13:02:29,506 main                             INFO  Application                       Version: 20250801.256
+2025-10-16 13:02:29,509 main                             INFO  LogUtil                           System ApplicationSupportDirectory=/Users/parthahuja/Library/Application Support
+2025-10-16 13:02:29,509 main                             INFO  LogUtil                           System CachesDirectory=/Users/parthahuja/Library/Caches
+2025-10-16 13:02:29,509 main                             INFO  LogUtil                           System DocumentsDirectory=/Users/parthahuja/Documents
+2025-10-16 13:02:29,509 main                             INFO  LogUtil                           System LibraryDirectory=/Users/parthahuja/Library
+2025-10-16 13:02:29,509 main                             INFO  LogUtil                           System SandboxEnabled=true
+2025-10-16 13:02:29,509 main                             INFO  LogUtil                           System apple.laf.useScreenMenuBar=true
+2025-10-16 13:02:29,509 main                             INFO  LogUtil                           System awt.toolkit=sun.lwawt.macosx.LWCToolkit
+2025-10-16 13:02:29,509 main                             INFO  LogUtil                           System awt.useSystemAAFontSettings=on
+2025-10-16 13:02:29,509 main                             INFO  LogUtil                           System com.apple.macos.useScreenMenuBar=true
+2025-10-16 13:02:29,509 main                             INFO  LogUtil                           System com.apple.mrj.application.apple.menu.about.name=WorkSmart
+2025-10-16 13:02:29,509 main                             INFO  LogUtil                           System file.encoding=UTF-8
+2025-10-16 13:02:29,509 main                             INFO  LogUtil                           System file.encoding.pkg=sun.io
+2025-10-16 13:02:29,509 main                             INFO  LogUtil                           System file.separator=/
+2025-10-16 13:02:29,509 main                             INFO  LogUtil                           System ftp.nonProxyHosts=local|*.local|169.254/16|*.169.254/16
+2025-10-16 13:02:29,509 main                             INFO  LogUtil                           System gopherProxySet=false
+2025-10-16 13:02:29,509 main                             INFO  LogUtil                           System http.nonProxyHosts=local|*.local|169.254/16|*.169.254/16
+2025-10-16 13:02:29,509 main                             INFO  LogUtil                           System java.awt.graphicsenv=sun.awt.CGraphicsEnvironment
+2025-10-16 13:02:29,510 main                             INFO  LogUtil                           System java.awt.printerjob=sun.lwawt.macosx.CPrinterJob
+2025-10-16 13:02:29,510 main                             INFO  LogUtil                           System java.class.path=/Applications/WorkSmart.app/Contents/Java/Classes:/Applications/WorkSmart.app/Contents/Java/json-20150729.jar:/Applications/WorkSmart.app/Contents/Java/commons-logging-1.2.jar:/Applications/WorkSmart.app/Contents/Java/opencv.jar:/Applications/WorkSmart.app/Contents/Java/openblas-macosx-x86_64.jar:/Applications/WorkSmart.app/Contents/Java/jsr305-1.3.9.jar:/Applications/WorkSmart.app/Contents/Java/javacpp.jar:/Applications/WorkSmart.app/Contents/Java/error_prone_annotations-2.0.18.jar:/Applications/WorkSmart.app/Contents/Java/swing-worker-1.1.jar:/Applications/WorkSmart.app/Contents/Java/guava-22.0.jar:/Applications/WorkSmart.app/Contents/Java/appframework-1.0.3.jar:/Applications/WorkSmart.app/Contents/Java/lombok-1.18.0.jar:/Applications/WorkSmart.app/Contents/Java/javacv-platform.jar:/Applications/WorkSmart.app/Contents/Java/openblas-platform.jar:/Applications/WorkSmart.app/Contents/Java/log4j-1.2.17.jar:/Applications/WorkSmart.app/Contents/Java/ffmpeg-macosx-x86_64.jar:/Applications/WorkSmart.app/Contents/Java/javacpp-platform.jar:/Applications/WorkSmart.app/Contents/Java/jnativehook-2.2.2.jar:/Applications/WorkSmart.app/Contents/Java/opencv-platform.jar:/Applications/WorkSmart.app/Contents/Java/javacv.jar:/Applications/WorkSmart.app/Contents/Java/httpclient-4.5.1.jar:/Applications/WorkSmart.app/Contents/Java/webcam-capture-driver-opencv-0.3.16-SNAPSHOT.jar:/Applications/WorkSmart.app/Contents/Java/commons-io-2.4.jar:/Applications/WorkSmart.app/Contents/Java/webp-imageio-0.1.6.jar:/Applications/WorkSmart.app/Contents/Java/ffmpeg.jar:/Applications/WorkSmart.app/Contents/Java/openblas.jar:/Applications/WorkSmart.app/Contents/Java/jna-platform-4.1.0.jar:/Applications/WorkSmart.app/Contents/Java/commons-codec-1.10.jar:/Applications/WorkSmart.app/Contents/Java/opencv-macosx-x86_64.jar:/Applications/WorkSmart.app/Contents/Java/j2objc-annotations-1.1.jar:/Applications/WorkSmart.app/Contents/Java/deskapp.jar_temp.jar:/Applications/WorkSmart.app/Contents/Java/AppleScriptEngine.jar:/Applications/WorkSmart.app/Contents/Java/deskapp.jar:/Applications/WorkSmart.app/Contents/Java/junique-1.0.4.jar:/Applications/WorkSmart.app/Contents/Java/httpclient-cache-4.5.1.jar:/Applications/WorkSmart.app/Contents/Java/animal-sniffer-annotations-1.14.jar:/Applications/WorkSmart.app/Contents/Java/slf4j-log4j12-1.7.12.jar:/Applications/WorkSmart.app/Contents/Java/ffmpeg-platform.jar:/Applications/WorkSmart.app/Contents/Java/commons-lang-2.6.jar:/Applications/WorkSmart.app/Contents/Java/webcam-capture-0.3.12.jar:/Applications/WorkSmart.app/Contents/Java/platform-3.5.2.jar:/Applications/WorkSmart.app/Contents/Java/jna-4.2.1.jar:/Applications/WorkSmart.app/Contents/Java/slf4j-api-1.7.12.jar:/Applications/WorkSmart.app/Contents/Java/httpcore-4.4.3.jar:/Applications/WorkSmart.app/Contents/Java/httpmime-4.5.1.jar:/Applications/WorkSmart.app/Contents/Java/vlcj-3.10.1.jar:/Applications/WorkSmart.app/Contents/Java/orange-extensions-1.3.0.jar:/Applications/WorkSmart.app/Contents/Java/ezmorph-1.0.6.jar
+2025-10-16 13:02:29,511 main                             INFO  LogUtil                           System java.class.version=52.0
+2025-10-16 13:02:29,511 main                             INFO  LogUtil                           System java.endorsed.dirs=/Applications/WorkSmart.app/Contents/PlugIns/jdk1.8.0_251.jdk/Contents/Home/jre/lib/endorsed
+2025-10-16 13:02:29,512 main                             INFO  LogUtil                           System java.ext.dirs=/Users/parthahuja/Library/Java/Extensions:/Applications/WorkSmart.app/Contents/PlugIns/jdk1.8.0_251.jdk/Contents/Home/jre/lib/ext:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java
+2025-10-16 13:02:29,512 main                             INFO  LogUtil                           System java.home=/Applications/WorkSmart.app/Contents/PlugIns/jdk1.8.0_251.jdk/Contents/Home/jre
+2025-10-16 13:02:29,512 main                             INFO  LogUtil                           System java.io.tmpdir=/var/folders/tt/x6dzz6y16lx7d7539yzs7fym0000gn/T/
+2025-10-16 13:02:29,512 main                             INFO  LogUtil                           System java.library.path=/Applications/WorkSmart.app/Contents/MacOS
+2025-10-16 13:02:29,512 main                             INFO  LogUtil                           System java.runtime.name=Java(TM) SE Runtime Environment
+2025-10-16 13:02:29,512 main                             INFO  LogUtil                           System java.runtime.version=1.8.0_251-b08
+2025-10-16 13:02:29,513 main                             INFO  LogUtil                           System java.specification.name=Java Platform API Specification
+2025-10-16 13:02:29,513 main                             INFO  LogUtil                           System java.specification.vendor=Oracle Corporation
+2025-10-16 13:02:29,513 main                             INFO  LogUtil                           System java.specification.version=1.8
+2025-10-16 13:02:29,513 main                             INFO  LogUtil                           System java.vendor=Oracle Corporation
+2025-10-16 13:02:29,513 main                             INFO  LogUtil                           System java.vendor.url=http://java.oracle.com/
+2025-10-16 13:02:29,513 main                             INFO  LogUtil                           System java.vendor.url.bug=http://bugreport.sun.com/bugreport/
+2025-10-16 13:02:29,513 main                             INFO  LogUtil                           System java.version=1.8.0_251
+2025-10-16 13:02:29,513 main                             INFO  LogUtil                           System java.vm.info=mixed mode
+2025-10-16 13:02:29,513 main                             INFO  LogUtil                           System java.vm.name=Java HotSpot(TM) 64-Bit Server VM
+2025-10-16 13:02:29,513 main                             INFO  LogUtil                           System java.vm.specification.name=Java Virtual Machine Specification
+2025-10-16 13:02:29,514 main                             INFO  LogUtil                           System java.vm.specification.vendor=Oracle Corporation
+2025-10-16 13:02:29,514 main                             INFO  LogUtil                           System java.vm.specification.version=1.8
+2025-10-16 13:02:29,514 main                             INFO  LogUtil                           System java.vm.vendor=Oracle Corporation
+2025-10-16 13:02:29,514 main                             INFO  LogUtil                           System java.vm.version=25.251-b08
+2025-10-16 13:02:29,514 main                             INFO  LogUtil                           System line.separator=
+
+2025-10-16 13:02:29,514 main                             INFO  LogUtil                           System org.bytedeco.javacpp.maxPhysicalBytes=2816m
+2025-10-16 13:02:29,514 main                             INFO  LogUtil                           System os.arch=x86_64
+2025-10-16 13:02:29,514 main                             INFO  LogUtil                           System os.name=Mac OS X
+2025-10-16 13:02:29,514 main                             INFO  LogUtil                           System os.version=26.0.1
+2025-10-16 13:02:29,514 main                             INFO  LogUtil                           System path.separator=:
+2025-10-16 13:02:29,514 main                             INFO  LogUtil                           System socksNonProxyHosts=local|*.local|169.254/16|*.169.254/16
+2025-10-16 13:02:29,514 main                             INFO  LogUtil                           System sun.arch.data.model=64
+2025-10-16 13:02:29,515 main                             INFO  LogUtil                           System sun.awt.enableExtraMouseButtons=true
+2025-10-16 13:02:29,515 main                             INFO  LogUtil                           System sun.boot.class.path=/Applications/WorkSmart.app/Contents/PlugIns/jdk1.8.0_251.jdk/Contents/Home/jre/lib/resources.jar:/Applications/WorkSmart.app/Contents/PlugIns/jdk1.8.0_251.jdk/Contents/Home/jre/lib/rt.jar:/Applications/WorkSmart.app/Contents/PlugIns/jdk1.8.0_251.jdk/Contents/Home/jre/lib/sunrsasign.jar:/Applications/WorkSmart.app/Contents/PlugIns/jdk1.8.0_251.jdk/Contents/Home/jre/lib/jsse.jar:/Applications/WorkSmart.app/Contents/PlugIns/jdk1.8.0_251.jdk/Contents/Home/jre/lib/jce.jar:/Applications/WorkSmart.app/Contents/PlugIns/jdk1.8.0_251.jdk/Contents/Home/jre/lib/charsets.jar:/Applications/WorkSmart.app/Contents/PlugIns/jdk1.8.0_251.jdk/Contents/Home/jre/lib/jfr.jar:/Applications/WorkSmart.app/Contents/PlugIns/jdk1.8.0_251.jdk/Contents/Home/jre/classes
+2025-10-16 13:02:29,515 main                             INFO  LogUtil                           System sun.boot.library.path=/Applications/WorkSmart.app/Contents/PlugIns/jdk1.8.0_251.jdk/Contents/Home/jre/lib
+2025-10-16 13:02:29,515 main                             INFO  LogUtil                           System sun.cpu.endian=little
+2025-10-16 13:02:29,515 main                             INFO  LogUtil                           System sun.cpu.isalist=
+2025-10-16 13:02:29,515 main                             INFO  LogUtil                           System sun.font.fontmanager=sun.font.CFontManager
+2025-10-16 13:02:29,515 main                             INFO  LogUtil                           System sun.io.unicode.encoding=UnicodeBig
+2025-10-16 13:02:29,515 main                             INFO  LogUtil                           System sun.java.command=com.virtualoffice.client.Application
+2025-10-16 13:02:29,515 main                             INFO  LogUtil                           System sun.java.launcher=SUN_STANDARD
+2025-10-16 13:02:29,515 main                             INFO  LogUtil                           System sun.jnu.encoding=UTF-8
+2025-10-16 13:02:29,515 main                             INFO  LogUtil                           System sun.management.compiler=HotSpot 64-Bit Tiered Compilers
+2025-10-16 13:02:29,515 main                             INFO  LogUtil                           System sun.os.patch.level=unknown
+2025-10-16 13:02:29,515 main                             INFO  LogUtil                           System swing.aatext=true
+2025-10-16 13:02:29,515 main                             INFO  LogUtil                           System user.country=IN
+2025-10-16 13:02:29,515 main                             INFO  LogUtil                           System user.dir=/Users/parthahuja
+2025-10-16 13:02:29,515 main                             INFO  LogUtil                           System user.home=/Users/parthahuja
+2025-10-16 13:02:29,515 main                             INFO  LogUtil                           System user.language=en
+2025-10-16 13:02:29,515 main                             INFO  LogUtil                           System user.name=parthahuja
+2025-10-16 13:02:29,515 main                             INFO  LogUtil                           System user.timezone=Asia/Kolkata
+2025-10-16 13:02:29,517 main                             INFO  LogUtil                           System version=20250801.256
+2025-10-16 13:02:29,519 main                             INFO  Application                       Screens: 1
+2025-10-16 13:02:29,520 main                             INFO  Application                       1512.0x982.0
+2025-10-16 13:02:29,520 main                             INFO  Preferences                       Preference com.virtualoffice.client.Application.webcamSource=MacBook Pro Camera
+2025-10-16 13:02:29,520 main                             INFO  Preferences                       Preference com.virtualoffice.client.Application.licenseAgreed=true
+2025-10-16 13:02:29,520 main                             INFO  Preferences                       Preference com.virtualoffice.client.Application.signInOnLaunch=false
+2025-10-16 13:02:29,520 main                             INFO  Preferences                       Preference com.virtualoffice.client.Application.webcamEnable=true
+2025-10-16 13:02:29,521 main                             INFO  Preferences                       Preference com.virtualoffice.client.Application.uploadLogs=true
+2025-10-16 13:02:29,521 main                             INFO  Preferences                       Preference com.virtualoffice.client.net.ProxyInfo.type=NONE
+2025-10-16 13:02:29,521 main                             INFO  Preferences                       Preference com.virtualoffice.client.Application.webcamDelay=5
+2025-10-16 13:02:29,521 main                             INFO  Preferences                       Preference com.virtualoffice.client.Application.webcamFrameRate=30.0
+2025-10-16 13:02:29,521 main                             INFO  Preferences                       Preference com.virtualoffice.client.Application.launchAtStartup=false
+2025-10-16 13:02:29,521 main                             INFO  Preferences                       Preference com.virtualoffice.client.Application.webcamDriver=OpenCV
+2025-10-16 13:02:29,521 main                             INFO  Preferences                       Preference com.virtualoffice.client.Application.webcamExceptions=[]
+2025-10-16 13:02:29,522 main                             INFO  Preferences                       Preference com.virtualoffice.client.ui.LoginFrame.rememberMe=true
+2025-10-16 13:02:29,522 main                             INFO  Preferences                       Preference com.virtualoffice.client.ui.LoginFrame.userName=aryaanahuja14@gmail.com
+2025-10-16 13:02:29,522 main                             INFO  Preferences                       Preference com.virtualoffice.client.Application.startActivityOnSignIn=false
+2025-10-16 13:02:29,523 main                             INFO  Application                       Latest build with old files check...
+2025-10-16 13:02:29,523 main                             INFO  Application                       Acquiring unique lock...
+2025-10-16 13:02:29,532 main                             INFO  Application                       Lock acquired.
+2025-10-16 13:02:29,534 AWT-EventQueue-0                 INFO  Application                       Running event queue event...
+2025-10-16 13:02:29,556 AWT-EventQueue-0                 INFO  Application                       window translucency supported: true
+2025-10-16 13:02:29,691 AWT-EventQueue-0                 INFO  Application                       Bringing update frame to front...
+2025-10-16 13:02:29,939 SwingWorker-pool-16-thread-1     INFO  UpdateCheckFrame                  Gettinng update info...
+2025-10-16 13:02:29,942 SwingWorker-pool-16-thread-1     INFO  UpdateCheckFrame                  Release channel: stable
+2025-10-16 13:02:29,943 SwingWorker-pool-16-thread-1     INFO  PortalClient                      Executing GET request, url= https://api.crossovertool.com/service/software/upgrade/JavaClient?crt=20250801.256&os=OS_X&osVersion=26.0.1&brand=WorkSmart&releaseChannel=stable
+2025-10-16 13:02:32,305 SwingWorker-pool-16-thread-1     INFO  UpdateCheckFrame                  Response from webservice: {"latestVersion":"20250801.256","latestVersionLocation":"ftp","brand":"","os":"OS_X","osVersion":"10.15.02","minimumSupportedVersion":"20250801.256","clientType":"Java","minCrtVersion":"20180608"}
+2025-10-16 13:02:32,308 SwingWorker-pool-16-thread-1     INFO  UpdateCheckFrame                  latest version - 20250801.256
+2025-10-16 13:02:32,308 SwingWorker-pool-16-thread-1     INFO  UpdateCheckFrame                  minimum supported version - 20250801.256
+2025-10-16 13:02:32,343 AWT-EventQueue-0                 INFO  UpdateCheckFrame                  Done getting update info.
+2025-10-16 13:02:32,346 AWT-EventQueue-0                 INFO  UpdateCheckFrame                  current version 20250801.256
+2025-10-16 13:02:32,347 AWT-EventQueue-0                 INFO  UpdateCheckFrame                  minimum supported version 20250801.256
+2025-10-16 13:02:32,347 AWT-EventQueue-0                 INFO  UpdateCheckFrame                  latest version 20250801.256
+2025-10-16 13:02:32,347 AWT-EventQueue-0                 INFO  UpdateCheckFrame                  loading LoginFrame
+2025-10-16 13:02:32,382 AWT-EventQueue-0                 INFO  Application                       window translucency supported: true
+2025-10-16 13:02:32,777 AWT-EventQueue-0                 INFO  UpdateCheckFrame                  Signin on launch is false
+2025-10-16 13:02:33,698 SwingWorker-pool-16-thread-2     INFO  PortalClient                      Logging in...
+2025-10-16 13:02:33,703 SwingWorker-pool-16-thread-2     INFO  PortalClient                      Executing POST request, url=https://api.crossovertool.com/service/login
+2025-10-16 13:02:34,128 pool-3-thread-1                  INFO  DataCapturer                      Init data capture in logged in
+2025-10-16 13:02:34,132 pool-3-thread-2                  INFO  AbstractJob                       Scheduling job: PollsRequestJob
+2025-10-16 13:02:34,133 pool-3-thread-1                  INFO  DataCapturer                      Initializing data capturer...
+2025-10-16 13:02:34,138 pool-3-thread-1                  INFO  AbstractJob                       
+2025-10-16 13:02:34,138 pool-3-thread-1                  INFO  DataCapturer                      Starting data sync job...
+2025-10-16 13:02:34,140 pool-3-thread-1                  INFO  AbstractJob                       Scheduling job: DataSyncJob
+2025-10-16 13:02:34,145 pool-14-thread-1                 INFO  AbstractJob                       Running job: PollsRequestJob
+2025-10-16 13:02:34,148 pool-14-thread-1                 INFO  PollsClient                       Requesting pending polls...
+2025-10-16 13:02:34,154 pool-14-thread-1                 INFO  PortalClient                      Executing GET request, url= https://api.crossover.com/api/productivity/polls/pending
+2025-10-16 13:02:34,154 SwingWorker-pool-16-thread-2     INFO  ServerTimeService                 Got server time: 2025-10-16 07:32:33
+2025-10-16 13:02:34,154 SwingWorker-pool-16-thread-2     INFO  PortalClient                      Executing GET request, url= https://api.crossover.com/api/tracker/sync?timezone=+05:30
+2025-10-16 13:02:34,188 pool-3-thread-1                  INFO  AbstractJob                       
+2025-10-16 13:02:34,189 pool-3-thread-1                  INFO  DataCapturer                      Starting timecard upload job...
+2025-10-16 13:02:34,190 pool-3-thread-1                  INFO  AbstractJob                       Scheduling job: TimecardUploadJob
+2025-10-16 13:02:34,193 pool-21-thread-1                 INFO  AbstractJob                       Running job: TimecardUploadJob
+2025-10-16 13:02:34,246 pool-21-thread-1                 INFO  ActivityJob                       readTimecardFromPath done:/Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_20_00/json07_20_00.dcj
+2025-10-16 13:02:34,264 pool-21-thread-1                 ERROR Timecard                          org.json.JSONException: JSONObject["events"] not found.
+2025-10-16 13:02:34,266 pool-21-thread-1                 ERROR ActivityJob                       Read incorrect timecard from Data_10_16_25_07_10_00
+2025-10-16 13:02:34,269 pool-21-thread-1                 ERROR Timecard                          org.json.JSONException: JSONObject["events"] not found.
+2025-10-16 13:02:34,270 pool-21-thread-1                 ERROR ActivityJob                       Read incorrect timecard from Data_10_16_25_07_00_00
+2025-10-16 13:02:34,270 pool-21-thread-1                 INFO  TimecardUploadJob                 Found pending timecards: 1
+2025-10-16 13:02:34,271 pool-21-thread-1                 INFO  DataSyncJob                       Synchronizing data
+2025-10-16 13:02:34,276 pool-21-thread-1                 INFO  PortalClient                      Executing GET request, url= https://api.crossover.com/api/tracker/sync?timezone=+05:30
+2025-10-16 13:02:34,319 AWT-EventQueue-0                 INFO  Application                       window translucency supported: true
+2025-10-16 13:02:34,425 pool-3-thread-2                  INFO  Application                       window translucency supported: true
+2025-10-16 13:02:35,520 pool-14-thread-1                 INFO  PollsRequestJob                   No pending polls found
+2025-10-16 13:02:35,625 SwingWorker-pool-16-thread-2     INFO  GlobalData                        Updating data...
+2025-10-16 13:02:35,632 SwingWorker-pool-16-thread-2     INFO  GlobalData                        User: 38044, team: 845, timezone: +05:30, hours today: 3:50, hours this week: 19:50
+2025-10-16 13:02:35,632 SwingWorker-pool-16-thread-2     INFO  GlobalData                        Autobot_list successfully loaded.
+2025-10-16 13:02:35,688 AWT-EventQueue-0                 INFO  LoginFrame                        Login successful.
+2025-10-16 13:02:35,690 AWT-EventQueue-0                 INFO  LoginFrame                        Starting tracking on sign in is false
+2025-10-16 13:02:35,694 Thread-5                         INFO  PortalClient                      Executing POST request, url=https://api.crossovertool.com/service/update_client_version
+2025-10-16 13:02:35,712 pool-21-thread-1                 INFO  GlobalData                        Updating data...
+2025-10-16 13:02:35,725 pool-21-thread-1                 INFO  GlobalData                        User: 38044, team: 845, timezone: +05:30, hours today: 3:50, hours this week: 19:50
+2025-10-16 13:02:35,725 pool-21-thread-1                 INFO  GlobalData                        Autobot_list successfully loaded.
+2025-10-16 13:02:35,725 pool-21-thread-1                 INFO  TimecardUploadJob                 Ignore a timecard without activity: 2025-10-16 07:20:00
+2025-10-16 13:02:37,424 pool-3-thread-2                  INFO  MainFrame                         Creating webcam preview pane...
+2025-10-16 13:02:39,966 AWT-EventQueue-0                 INFO  MainFrame                         Starting time tracking...
+2025-10-16 13:02:39,968 pool-6-thread-1                  INFO  DataCapturer                      Data capturer::start...
+2025-10-16 13:02:40,023 SwingWorker-pool-16-thread-4     INFO  PortalClient                      Executing POST request, url=https://api.crossovertool.com/service/update_status
+2025-10-16 13:02:40,197 pool-6-thread-1                  ERROR Timecard                          org.json.JSONException: JSONObject["events"] not found.
+2025-10-16 13:02:40,198 pool-6-thread-1                  ERROR ActivityJob                       Read incorrect timecard from Data_10_16_25_07_10_00
+2025-10-16 13:02:40,199 pool-6-thread-1                  ERROR Timecard                          org.json.JSONException: JSONObject["events"] not found.
+2025-10-16 13:02:40,199 pool-6-thread-1                  ERROR ActivityJob                       Read incorrect timecard from Data_10_16_25_07_00_00
+2025-10-16 13:02:40,203 pool-6-thread-1                  INFO  DataCapturer                      Scheduling jobs...
+2025-10-16 13:02:40,226 pool-6-thread-1                  INFO  NativeHookService                 adding native hooks...
+2025-10-16 13:02:40,226 pool-6-thread-1                  INFO  NativeHookService                 team id: : 845
+2025-10-16 13:02:40,226 pool-6-thread-1                  INFO  NativeHookService                 app capture enabled: true
+2025-10-16 13:02:40,286 pool-6-thread-1                  INFO  AbstractJob                       
+2025-10-16 13:02:40,286 pool-6-thread-1                  INFO  DataCapturer                      Team: Team{id=845, companyId='39', name='Eng.Feature', screenshotFrequency=3, webcamshotFrequency=1, isApplicationCaptureEnabled=true, isCpuUsageEnabled=false, isKeylogEnabled=false, sessionTimeOutMinutes=30, isMediaCaptureEnabled=true, alwaysOnTracking=false, isCameraCaptureEnabled=false, isMicrophoneCaptureEnabled=false, isCameraGeofencedCaptureEnabled=false, isMicrophoneGeofencedCaptureEnabled=false, isDisableBlocker=false, isAiAssistEnabled=false}
+2025-10-16 13:02:40,287 pool-6-thread-1                  INFO  AbstractJob                       
+2025-10-16 13:02:40,288 pool-6-thread-1                  INFO  AbstractJob                       
+2025-10-16 13:02:40,288 pool-6-thread-1                  INFO  DataCapturer                      Application capture enabled: true
+2025-10-16 13:02:40,288 pool-6-thread-1                  INFO  DataCapturer                      Starting jobs...
+2025-10-16 13:02:40,306 pool-6-thread-1                  INFO  NativeHookService                 Global key hook successfully registered
+2025-10-16 13:02:40,307 pool-6-thread-1                  INFO  AbstractJob                       Scheduling job: ActivityJob
+2025-10-16 13:02:40,307 pool-6-thread-1                  INFO  ScreenshotJob                     Starting screenshot job...
+2025-10-16 13:02:40,309 pool-6-thread-1                  INFO  WebcamshotJob                     Starting webcamshot job...
+2025-10-16 13:02:40,310 pool-6-thread-1                  INFO  AbstractJob                       Scheduling job: LogFileUploadJob
+2025-10-16 13:02:40,310 pool-6-thread-1                  INFO  ScreenStreamJob                   Starting screen stream job...
+2025-10-16 13:02:40,314 pool-1-thread-1                  INFO  DataCapturer                      Low data mode status: true
+2025-10-16 13:02:40,319 pool-6-thread-1                  INFO  ScreenStreamCapture               Starting video capture from all screens
+2025-10-16 13:02:40,489 AWT-EventQueue-0                 INFO  MainFrame                         Status Set to online
+2025-10-16 13:02:41,413 pool-6-thread-1                  INFO  AbstractJob                       Scheduling job: ScreenStreamJob
+2025-10-16 13:02:41,413 pool-35-thread-1                 INFO  ScreenStreamCapture               Capturing screen: display-1 1512x982
+2025-10-16 13:02:41,416 pool-6-thread-1                  INFO  DataCapturer                      Data capture started.
+2025-10-16 13:02:41,416 pool-1-thread-1                  INFO  ScreenStreamJob                   Stopping screen stream job...
+2025-10-16 13:02:41,416 pool-1-thread-1                  INFO  ScreenStreamCapture               Stopping video capture
+2025-10-16 13:03:06,444 pool-27-thread-1                 INFO  ScreenshotJob                     ScreenshotJob build event
+2025-10-16 13:03:07,683 pool-27-thread-1                 INFO  ScreenshotJob                     ScreenshotJob save events
+2025-10-16 13:03:07,687 pool-27-thread-1                 INFO  ActivityJob                       readTimecardFromPath done:/Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_30_00/json07_30_00.dcj
+2025-10-16 13:03:09,157 pool-23-thread-1                 INFO  ActivityJob                       Saved an image to /Users/parthahuja/crossoverFiles/DataCapture/Data_10_16_25_07_30_00/screenshot_07_33_05.dcs

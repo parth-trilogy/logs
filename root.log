@@ -9905,3 +9905,47 @@
 2025-10-16 07:53:53,233 pool-29-thread-9                 INFO  WebcamDiscoveryService            Discovery will not run - driver JavaCvDriver does not support this feature
 2025-10-16 07:53:53,246 atomic-processor-1               INFO  WebcamOpenTask                    Opening webcam MacBook Pro Camera
 2025-10-16 07:53:59,899 atomic-processor-1               INFO  WebcamCloseTask                   Closing MacBook Pro Camera
+2025-10-16 12:45:39,042 AWT-EventQueue-0                 INFO  WebcamDiscoveryListener           Adding webcam Discovery Service
+2025-10-16 12:45:39,047 AWT-EventQueue-0                 INFO  WebcamDiscoveryService            Discovery will not run - driver JavaCvDriver does not support this feature
+2025-10-16 12:45:39,051 AWT-EventQueue-0                 INFO  WebcamDiscoveryListener           Adding webcam Discovery Service
+2025-10-16 12:45:39,051 AWT-EventQueue-0                 INFO  WebcamDiscoveryService            Discovery will not run - driver JavaCvDriver does not support this feature
+2025-10-16 12:45:40,193 pool-3-thread-2                  INFO  WebcamDiscoveryListener           Webcam has been discovered: MacBook Pro Camera
+2025-10-16 12:45:40,611 pool-3-thread-2                  INFO  WebcamDiscoveryService            Discovery will not run - driver JavaCvDriver does not support this feature
+2025-10-16 12:45:40,646 pool-3-thread-2                  INFO  WebcamDiscoveryService            Discovery will not run - driver JavaCvDriver does not support this feature
+2025-10-16 12:45:40,732 pool-3-thread-2                  INFO  WebcamDiscoveryService            Discovery will not run - driver JavaCvDriver does not support this feature
+2025-10-16 12:45:40,733 pool-3-thread-2                  INFO  WebcamDiscoveryService            Discovery will not run - driver JavaCvDriver does not support this feature
+2025-10-16 12:46:03,962 AWT-EventQueue-0                 INFO  WebcamDiscoveryService            Discovery will not run - driver JavaCvDriver does not support this feature
+2025-10-16 12:46:03,969 AWT-EventQueue-0                 INFO  WebcamDiscoveryService            Discovery will not run - driver JavaCvDriver does not support this feature
+2025-10-16 12:46:03,978 AWT-EventQueue-0                 INFO  WebcamDiscoveryService            Discovery will not run - driver JavaCvDriver does not support this feature
+2025-10-16 12:46:18,213 atomic-processor-1               INFO  WebcamOpenTask                    Opening webcam MacBook Pro Camera
+2025-10-16 12:46:30,691 atomic-processor-1               INFO  WebcamOpenTask                    Opening webcam MacBook Pro Camera
+2025-10-16 12:46:38,170 atomic-processor-1               INFO  WebcamCloseTask                   Closing MacBook Pro Camera
+2025-10-16 12:46:38,228 atomic-processor-1               INFO  WebcamOpenTask                    Opening webcam MacBook Pro Camera
+2025-10-16 12:46:44,374 atomic-processor-1               INFO  WebcamCloseTask                   Closing MacBook Pro Camera
+2025-10-16 12:48:59,685 AWT-EventQueue-0                 INFO  WebcamDiscoveryService            Discovery will not run - driver JavaCvDriver does not support this feature
+2025-10-16 12:48:59,713 AWT-EventQueue-0                 INFO  WebcamDiscoveryService            Discovery will not run - driver JavaCvDriver does not support this feature
+2025-10-16 12:48:59,715 SwingWorker-pool-16-thread-9     INFO  WebcamDiscoveryService            Discovery will not run - driver JavaCvDriver does not support this feature
+2025-10-16 12:49:00,358 SwingWorker-pool-16-thread-9     INFO  WebcamDiscoveryService            Discovery will not run - driver JavaCvDriver does not support this feature
+2025-10-16 12:49:00,361 pool-11-thread-1                 INFO  WebcamDiscoveryListener           Adding webcam Discovery Service
+2025-10-16 12:49:00,363 pool-11-thread-1                 INFO  WebcamDiscoveryService            Discovery will not run - driver JavaCvDriver does not support this feature
+2025-10-16 12:57:11,666 pool-31-thread-1                 INFO  WebcamDiscoveryService            Discovery will not run - driver JavaCvDriver does not support this feature
+2025-10-16 12:57:11,675 atomic-processor-1               INFO  WebcamOpenTask                    Opening webcam MacBook Pro Camera
+2025-10-16 12:57:19,704 atomic-processor-1               INFO  WebcamCloseTask                   Closing MacBook Pro Camera
+2025-10-16 12:58:07,706 AWT-EventQueue-0                 INFO  WebcamDiscoveryService            Discovery will not run - driver JavaCvDriver does not support this feature
+2025-10-16 12:58:07,711 AWT-EventQueue-0                 INFO  WebcamDiscoveryService            Discovery will not run - driver JavaCvDriver does not support this feature
+2025-10-16 12:58:07,711 AWT-EventQueue-0                 INFO  WebcamDiscoveryService            Discovery will not run - driver JavaCvDriver does not support this feature
+2025-10-16 12:58:09,480 AWT-EventQueue-0                 INFO  WebcamDiscoveryService            Discovery will not run - driver JavaCvDriver does not support this feature
+2025-10-16 12:58:09,481 AWT-EventQueue-0                 INFO  WebcamDiscoveryService            Discovery will not run - driver JavaCvDriver does not support this feature
+2025-10-16 12:58:09,482 SwingWorker-pool-16-thread-9     INFO  WebcamDiscoveryService            Discovery will not run - driver JavaCvDriver does not support this feature
+2025-10-16 12:58:09,884 SwingWorker-pool-16-thread-9     INFO  WebcamDiscoveryService            Discovery will not run - driver JavaCvDriver does not support this feature
+2025-10-16 12:58:09,887 pool-11-thread-2                 INFO  WebcamDiscoveryListener           Adding webcam Discovery Service
+2025-10-16 12:58:09,888 pool-11-thread-2                 INFO  WebcamDiscoveryService            Discovery will not run - driver JavaCvDriver does not support this feature
+2025-10-16 13:02:34,599 AWT-EventQueue-0                 INFO  WebcamDiscoveryListener           Adding webcam Discovery Service
+2025-10-16 13:02:34,608 AWT-EventQueue-0                 INFO  WebcamDiscoveryService            Discovery will not run - driver JavaCvDriver does not support this feature
+2025-10-16 13:02:34,615 AWT-EventQueue-0                 INFO  WebcamDiscoveryListener           Adding webcam Discovery Service
+2025-10-16 13:02:34,616 AWT-EventQueue-0                 INFO  WebcamDiscoveryService            Discovery will not run - driver JavaCvDriver does not support this feature
+2025-10-16 13:02:37,239 pool-3-thread-2                  INFO  WebcamDiscoveryListener           Webcam has been discovered: MacBook Pro Camera
+2025-10-16 13:02:37,359 pool-3-thread-2                  INFO  WebcamDiscoveryService            Discovery will not run - driver JavaCvDriver does not support this feature
+2025-10-16 13:02:37,381 pool-3-thread-2                  INFO  WebcamDiscoveryService            Discovery will not run - driver JavaCvDriver does not support this feature
+2025-10-16 13:02:37,451 pool-3-thread-2                  INFO  WebcamDiscoveryService            Discovery will not run - driver JavaCvDriver does not support this feature
+2025-10-16 13:02:37,452 pool-3-thread-2                  INFO  WebcamDiscoveryService            Discovery will not run - driver JavaCvDriver does not support this feature
